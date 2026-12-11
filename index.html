@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beautiful Chaos | WoW Forever Guild</title>
+    <style>
+        :root {
+            --bg: #0a0a0f;
+            --gold: #d4af37;
+            --purple: #6b2d8b;
+            --dark-purple: #2a0a3d;
+            --text: #e8e0f0;
+            --accent: #c9a227;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+        header {
+            position: relative;
+            height: 100vh;
+            min-height: 600px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            overflow: hidden;
+        }
+        header::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: url('banner-forever.jpg') center/cover no-repeat;
+            background-attachment: fixed;
+            z-index: 0;
+        }
+        header::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to bottom, rgba(0,0,0,0.4), rgba(0,0,0,0.25));
+            z-index: 1;
+        }
+        header > * {
+            position: relative;
+            z-index: 2;
+        }
+        .logo {
+            width: 220px;
+            height: 220px;
+            border-radius: 50%;
+            border: 5px solid var(--gold);
+            margin-bottom: 20px;
+            box-shadow: 0 0 40px var(--purple), 0 0 20px #000;
+            object-fit: cover;
+        }
+        h1 {
+            font-size: 4.2rem;
+            color: var(--gold);
+            text-shadow: 0 0 20px #000, 0 0 40px var(--purple);
+            letter-spacing: 3px;
+            margin-bottom: 10px;
+        }
+        .tagline {
+            font-size: 1.4rem;
+            color: #fff;
+            font-style: italic;
+            text-shadow: 0 2px 10px #000;
+        }
+        .ruleset {
+            margin-top: 15px;
+            background: rgba(107,45,139,0.7);
+            padding: 8px 20px;
+            border-radius: 20px;
+            border: 1px solid var(--gold);
+            font-weight: bold;
+            color: var(--gold);
+        }
+        nav {
+            position: sticky;
+            top: 0;
+            background: rgba(10,10,15,0.95);
+            backdrop-filter: blur(10px);
+            padding: 1rem;
+            z-index: 100;
+            border-bottom: 2px solid var(--gold);
+        }
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+        nav a {
+            color: var(--gold);
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: color 0.3s;
+        }
+        nav a:hover { color: #fff; }
+        section {
+            padding: 5rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        h2 {
+            color: var(--gold);
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            text-align: center;
+            text-shadow: 0 0 10px var(--purple);
+        }
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+        .about-text p { margin-bottom: 1rem; font-size: 1.1rem; }
+        .roster-table, .events {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 2rem;
+            background: rgba(42,10,61,0.4);
+        }
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid var(--purple);
+        }
+        th { background: var(--dark-purple); color: var(--gold); }
+        tr:hover { background: rgba(107,45,139,0.3); }
+        .recruit {
+            background: linear-gradient(135deg, var(--dark-purple), #1a0520);
+            padding: 3rem;
+            border-radius: 15px;
+            border: 2px solid var(--gold);
+            text-align: center;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 1.5rem;
+            padding: 15px 40px;
+            background: var(--gold);
+            color: #000;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: all 0.3s;
+        }
+        .btn:hover { background: #fff; transform: scale(1.05); }
+        footer {
+            background: #050508;
+            text-align: center;
+            padding: 2rem;
+            border-top: 2px solid var(--gold);
+            color: #888;
+        }
+        .forever-badge {
+            display: inline-block;
+            background: linear-gradient(45deg, #1a3a5c, #2a1a4a);
+            padding: 4px 12px;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            margin-left: 8px;
+            border: 1px solid var(--gold);
+        }
+        @media (max-width: 768px) {
+            header {
+                height: auto;
+                min-height: 70vh;
+                padding: 3rem 1rem 4rem;
+            }
+            .logo {
+                width: 140px;
+                height: 140px;
+            }
+            h1 { font-size: 2.4rem; letter-spacing: 1px; }
+            .tagline { font-size: 1.1rem; }
+            .ruleset { font-size: 0.9rem; padding: 6px 14px; }
+            nav { padding: 0.75rem 0.5rem; }
+            nav ul {
+                gap: 0.75rem 1.25rem;
+                font-size: 0.95rem;
+            }
+            section { padding: 3rem 1.2rem; }
+            h2 { font-size: 2rem; }
+            .about-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+            .roster-table, .events {
+                display: block;
+                overflow-x: auto;
+                -webkit-overflow-scrolling: touch;
+                font-size: 0.9rem;
+            }
+            th, td { padding: 10px 8px; white-space: nowrap; }
+            .recruit { padding: 2rem 1.5rem; }
+            .btn {
+                display: block;
+                width: 100%;
+                max-width: 320px;
+                margin: 0.75rem auto;
+                padding: 14px 20px;
+                text-align: center;
+            }
+            #links div { flex-direction: column; align-items: center; }
+        }
+        @media (max-width: 480px) {
+            h1 { font-size: 2rem; }
+            .logo { width: 120px; height: 120px; }
+            nav ul { gap: 0.5rem 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="logo.jpg" alt="Beautiful Chaos Logo" class="logo">
+        <h1>Beautiful Chaos</h1>
+        <p class="tagline">Chaos, perfected in Azeroth Forever</p>
+        <div class="ruleset">World of Warcraft: Forever • Normal Ruleset</div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#links">Armory</a></li>
+            <li><a href="#roster">Roster</a></li>
+            <li><a href="#progress">Progress</a></li>
+            <li><a href="#raid-signup">Raid Sign-Up</a></li>
+            <li><a href="#recruit">Recruitment</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="about">
+        <h2>About the Guild</h2>
+        <div class="about-grid">
+            <div class="about-text">
+                <p><strong>Beautiful Chaos</strong> is a guild on <strong>World of Warcraft: Forever</strong>, playing on the <strong>Normal ruleset</strong>.</p>
+                <p>We are a community of players who love the expanded Azeroth of Forever — from the new Skyborne starting experiences and floating islands to the deeper content in classic zones, Mount Hyjal, and beyond. Level 60 forever, with new raids, dungeons, and stories waiting to be explored.</p>
+                <p>Whether you're leveling, pushing dungeons, raiding the Barrow Deeps or Hyjal Summit, or just hanging out and having fun, Beautiful Chaos is about finding beauty in the chaos of Azeroth.</p>
+                <p>Active Discord, mature players, and a good sense of humor are what hold us together.</p>
+            </div>
+            <div>
+                <img src="banner-forever.jpg" alt="Forever Banner" style="width:100%; border-radius:10px; border:2px solid var(--gold);">
+            </div>
+        </div>
+    </section>
+
+    <section id="links">
+        <h2>Armory & Rankings</h2>
+        <p style="text-align:center; margin-bottom:2rem;">Look up guild members and progress on official and third-party sites. Forever is realmless — search by full character name (Firstname Surname) and Normal ruleset.</p>
+        <div style="display:flex; justify-content:center; gap:2rem; flex-wrap:wrap; margin-bottom:2rem;">
+            <a href="https://worldofwarcraft.blizzard.com/en-us/forever/us/armory" target="_blank" class="btn">Official Armory (US)</a>
+            <a href="https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory" target="_blank" class="btn">Official Armory (EU)</a>
+            <a href="https://forever.raider.io/" target="_blank" class="btn">Raider.IO Forever</a>
+            <a href="https://armorywowforever.com/" target="_blank" class="btn">Armory WoW Forever</a>
+        </div>
+        <p style="text-align:center; font-size:0.95rem; color:#aaa;">Search for “Beautiful Chaos” or individual members. Full roster links will be added as we grow. Example character link format: /armory/character/firstname-surname</p>
+    </section>
+
+    <section id="roster">
+        <h2>Guild Roster</h2>
+        <p style="text-align:center; margin-bottom:1rem;" id="roster-status">Loading live roster…</p>
+        <table class="roster-table">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Race</th>
+                    <th>Class</th>
+                    <th>Level</th>
+                    <th>Role / Notes</th>
+                </tr>
+            </thead>
+            <tbody id="roster-body">
+                <tr><td colspan="5" style="text-align:center; color:#aaa;">Loading…</td></tr>
+            </tbody>
+        </table>
+        <p style="text-align:center; margin-top:1rem; font-size:0.9rem; color:#aaa;" id="roster-meta"></p>
+    </section>
+
+    <section id="progress">
+        <h2>Raid Progress</h2>
+        <p style="text-align:center; margin-bottom:1.5rem;" id="progress-status">
+            Tracking Barrow Deeps (10), Hyjal Summit (20), and Onyxia's Lair (40).
+        </p>
+        <div id="progress-content" style="text-align:center; padding:2rem; background:rgba(42,10,61,0.4); border-radius:10px; border:1px solid var(--purple);">
+            <p>Loading progress…</p>
+        </div>
+        <div style="display:flex; justify-content:center; gap:1rem; flex-wrap:wrap; margin-top:1.5rem;">
+            <a href="https://wowforeverprogress.com/" target="_blank" class="btn">WoW Forever Progress</a>
+            <a href="https://www.warcraftlogs.com/" target="_blank" class="btn">Warcraft Logs</a>
+            <a href="https://foreverdb.net/" target="_blank" class="btn">ForeverDB</a>
+        </div>
+        <p style="text-align:center; margin-top:1rem; font-size:0.9rem; color:#aaa;">
+            Upload your logs to Warcraft Logs and claim the guild on Progress for full rankings.
+        </p>
+    </section>
+
+    <section id="raid-signup">
+        <h2>Raid Sign-Up</h2>
+        <p style="text-align:center; margin-bottom:1.5rem;">Sign up for the next raid. Use your exact in-game character name.</p>
+
+        <form id="raidForm" style="max-width:600px; margin:0 auto; background:rgba(42,10,61,0.4); padding:2rem; border-radius:15px; border:1px solid var(--purple);">
+            <div style="margin-bottom:1rem;">
+                <label for="charName" style="display:block; margin-bottom:0.4rem; color:var(--gold); font-weight:bold;">Character Name</label>
+                <input type="text" id="charName" name="character" required placeholder="Firstname Surname"
+                       style="width:100%; padding:12px; border-radius:6px; border:1px solid var(--purple); background:#1a0520; color:#fff;">
+            </div>
+
+            <div style="margin-bottom:1rem;">
+                <label for="raidDate" style="display:block; margin-bottom:0.4rem; color:var(--gold); font-weight:bold;">Raid Date</label>
+                <input type="date" id="raidDate" name="raidDate" required
+                       style="width:100%; padding:12px; border-radius:6px; border:1px solid var(--purple); background:#1a0520; color:#fff;">
+            </div>
+
+            <div style="margin-bottom:1.5rem;">
+                <label for="duration" style="display:block; margin-bottom:0.4rem; color:var(--gold); font-weight:bold;">How long will you be available?</label>
+                <select id="duration" name="duration" required
+                        style="width:100%; padding:12px; border-radius:6px; border:1px solid var(--purple); background:#1a0520; color:#fff;">
+                    <option value="">Select duration</option>
+                    <option value="1 hour">1 hour</option>
+                    <option value="2 hours">2 hours</option>
+                    <option value="3 hours">3 hours</option>
+                    <option value="4+ hours">4+ hours</option>
+                    <option value="Full raid">Full raid</option>
+                    <option value="Flexible">Flexible</option>
+                </select>
+            </div>
+
+            <div style="margin-bottom:1.5rem;">
+                <label style="display:block; margin-bottom:0.5rem; color:var(--gold); font-weight:bold;">Status</label>
+                <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+                    <label style="display:flex; align-items:center; gap:0.4rem; cursor:pointer;">
+                        <input type="radio" name="status" value="Going" required> Going
+                    </label>
+                    <label style="display:flex; align-items:center; gap:0.4rem; cursor:pointer;">
+                        <input type="radio" name="status" value="Tentative"> Tentative
+                    </label>
+                    <label style="display:flex; align-items:center; gap:0.4rem; cursor:pointer;">
+                        <input type="radio" name="status" value="Not Going"> Not Going
+                    </label>
+                </div>
+            </div>
+
+            <div style="margin-bottom:1.5rem;">
+                <label for="notes" style="display:block; margin-bottom:0.4rem; color:var(--gold); font-weight:bold;">Notes (optional)</label>
+                <textarea id="notes" name="notes" rows="3" placeholder="Role, availability, etc."
+                          style="width:100%; padding:12px; border-radius:6px; border:1px solid var(--purple); background:#1a0520; color:#fff;"></textarea>
+            </div>
+
+            <button type="submit" class="btn" style="width:100%; border:none; cursor:pointer;">Submit Sign-Up</button>
+            <p id="formMessage" style="text-align:center; margin-top:1rem; color:var(--gold);"></p>
+        </form>
+
+        <div style="text-align:center; margin-top:1.5rem; font-size:0.9rem; color:#aaa;">
+            <p>Sign-ups are sent directly to the guild Discord channel.</p>
+        </div>
+    </section>
+
+    <script>
+        // === DISCORD WEBHOOK ===
+        // Replace the URL below with your actual Discord webhook URL
+        const DISCORD_WEBHOOK = "https://discord.com/api/webhooks/YOUR_WEBHOOK_ID/YOUR_WEBHOOK_TOKEN";
+
+        document.getElementById('raidForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            const form = e.target;
+            const messageEl = document.getElementById('formMessage');
+
+            const data = {
+                character: form.character.value.trim(),
+                raidDate: form.raidDate.value,
+                duration: form.duration.value,
+                status: form.status.value,
+                notes: form.notes.value.trim(),
+                timestamp: new Date().toISOString()
+            };
+
+            // Color based on status
+            const color = data.status === "Going" ? 0x2ecc71 :
+                          data.status === "Tentative" ? 0xf1c40f :
+                          0xe74c3c;
+
+            const payload = {
+                embeds: [{
+                    title: "Raid Sign-Up",
+                    color: color,
+                    fields: [
+                        { name: "Character", value: data.character, inline: true },
+                        { name: "Status", value: data.status, inline: true },
+                        { name: "Raid Date", value: data.raidDate || "Not set", inline: true },
+                        { name: "Available For", value: data.duration || "Not set", inline: true },
+                        { name: "Notes", value: data.notes || "None", inline: false }
+                    ],
+                    timestamp: data.timestamp,
+                    footer: { text: "Beautiful Chaos • WoW Forever" }
+                }]
+            };
+
+            messageEl.textContent = "Sending…";
+
+            try {
+                const res = await fetch(DISCORD_WEBHOOK, {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify(payload)
+                });
+
+                if (!res.ok) throw new Error("Discord returned " + res.status);
+
+                // Also keep a local copy
+                let signups = JSON.parse(localStorage.getItem('raidSignups') || '[]');
+                signups = signups.filter(s => s.character.toLowerCase() !== data.character.toLowerCase());
+                signups.push(data);
+                localStorage.setItem('raidSignups', JSON.stringify(signups));
+
+                messageEl.textContent = `Thanks! ${data.character} marked as ${data.status}.`;
+                form.reset();
+            } catch (err) {
+                console.error(err);
+                messageEl.textContent = "Could not send to Discord. Check the webhook URL.";
+            }
+        });
+    </script>
+
+    <section id="recruit">
+        <div class="recruit">
+            <h2>Join Beautiful Chaos</h2>
+            <p>We are recruiting for <strong>leveling help</strong>, <strong>level 60 content</strong> (dungeons, raids like Hyjal Summit, Barrow Deeps, Onyxia’s Lair), and a small focus on <strong>PvP</strong> (battlegrounds and world PvP when flagged).</p>
+                <p style="margin:1rem 0;"><strong>Looking for:</strong> Active players of all levels and classes. Whether you're new to Forever, racing to 60, pushing endgame, or enjoying some casual PvP — you fit here. Maturity and Discord use preferred.</p>
+            <p>Whether you're chasing the new raids, exploring Zephras Isle and Mount Hyjal, or just want a solid group of friends — come find the beauty in the chaos.</p>
+            <a href="#contact" class="btn">Apply / Contact Us</a>
+        </div>
+    </section>
+
+    <section id="events">
+        <h2>Schedule & Activities</h2>
+        <table class="events">
+            <thead>
+                <tr>
+                    <th>Activity</th>
+                    <th>When</th>
+                    <th>Notes</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>Raid Nights</td><td>TBD (e.g. Tue/Thu)</td><td>Hyjal Summit, Barrow Deeps, Onyxia, etc.</td></tr>
+                <tr><td>Dungeon Runs</td><td>Flexible</td><td>New Forever dungeons + classics</td></tr>
+                <tr><td>Leveling / Alts</td><td>Anytime</td><td>Help for new players and Skyborne</td></tr>
+                <tr><td>Community Hangouts</td><td>Discord / in-game</td><td>Just vibes and chaos</td></tr>
+            </tbody>
+        </table>
+        <p style="text-align:center; margin-top:1.5rem;">Times and details will be posted in Discord. Check with officers for the current schedule.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact & Discord</h2>
+        <div style="text-align:center; max-width:700px; margin:0 auto;">
+            <p style="font-size:1.2rem; margin-bottom:1rem;">Ready to join the chaos on WoW Forever?</p>
+            <p><strong>Discord:</strong> [Your Discord invite link here]</p>
+            <p><strong>In-game / Battle.net:</strong> [Officer contact]</p>
+            <p style="margin-top:1.5rem;">Message an officer in-game on the Normal ruleset or hop in Discord to get started.</p>
+            <a href="#recruit" class="btn">See Recruitment</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Beautiful Chaos • World of Warcraft: Forever • Normal Ruleset</p>
+        <p>Where beauty meets the storm in Azeroth Forever.</p>
+    </footer>
+
+    <script>
+        async function loadRoster() {
+            try {
+                const res = await fetch('roster.json');
+                if (!res.ok) throw new Error('No roster.json yet');
+                const data = await res.json();
+                const tbody = document.getElementById('roster-body');
+                const status = document.getElementById('roster-status');
+                const meta = document.getElementById('roster-meta');
+
+                status.textContent = `${data.guild || 'Beautiful Chaos'} — ${data.ruleset || 'Normal'} ruleset`;
+                meta.textContent = `${data.member_count || 0} members • Updated ${data.updated ? new Date(data.updated).toLocaleString() : 'recently'}`;
+
+                const rows = (data.members || []).slice(0, 80).map(m =>
+                    `<tr>
+                        <td>${m.full_name || m.name}</td>
+                        <td>${m.race || '—'}</td>
+                        <td>${m.class || '—'}</td>
+                        <td>${m.level || '—'}</td>
+                        <td>${m.rank_name || '—'}</td>
+                    </tr>`
+                ).join('');
+                tbody.innerHTML = rows || '<tr><td colspan="5" style="text-align:center;">No members found</td></tr>';
+            } catch (e) {
+                document.getElementById('roster-status').textContent = 'Roster will appear after the first update';
+                document.getElementById('roster-body').innerHTML = '<tr><td colspan="5" style="text-align:center; color:#aaa;">Run update_guild.py or wait for the daily GitHub Action</td></tr>';
+            }
+        }
+
+        async function loadProgress() {
+            try {
+                const res = await fetch('progress.json');
+                if (!res.ok) throw new Error('No progress.json yet');
+                const data = await res.json();
+                const container = document.getElementById('progress-content');
+                const status = document.getElementById('progress-status');
+
+                status.textContent = `Last checked: ${data.updated ? new Date(data.updated).toLocaleString() : 'recently'}`;
+
+                const progress = data.progress || {};
+                const keys = Object.keys(progress);
+                if (keys.length === 0) {
+                    container.innerHTML = `
+                        <p>No raid kills found in the Blizzard API yet.</p>
+                        <p style="margin-top:0.5rem; color:#aaa;">Encounters are still sparse on Forever. Full rankings live on the sites below.</p>
+                    `;
+                } else {
+                    let html = '<table class="roster-table" style="margin:0 auto; max-width:600px;"><thead><tr><th>Instance</th><th>Bosses Killed</th></tr></thead><tbody>';
+                    for (const inst of keys) {
+                        const p = progress[inst];
+                        const names = (p.killed || []).slice(0, 5).join(', ');
+                        html += `<tr><td>${inst}</td><td>${p.count || 0}${names ? ' (' + names + ')' : ''}</td></tr>`;
+                    }
+                    html += '</tbody></table>';
+                    container.innerHTML = html;
+                }
+            } catch (e) {
+                document.getElementById('progress-content').innerHTML = '<p>Progress data will appear after the first update.</p>';
+            }
+        }
+
+        loadRoster();
+        loadProgress();
+    </script>
+</body>
+</html>
