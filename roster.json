@@ -1,0 +1,329 @@
+{
+  "guild": "Beautiful Chaos",
+  "ruleset": "Normal",
+  "faction": "Horde",
+  "member_count": 32,
+  "updated": "2026-12-11T03:28:25.076560Z",
+  "members": [
+    {
+      "name": "Death",
+      "surname": "Snuggler",
+      "full_name": "Death Snuggler",
+      "level": 60,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 0,
+      "rank_name": "Guild Master"
+    },
+    {
+      "name": "Jackknife",
+      "surname": "Slay",
+      "full_name": "Jackknife Slay",
+      "level": 60,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 1,
+      "rank_name": "Rank 1"
+    },
+    {
+      "name": "Vulpes",
+      "surname": "Rogue",
+      "full_name": "Vulpes Rogue",
+      "level": 55,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 1,
+      "rank_name": "Rank 1"
+    },
+    {
+      "name": "Nowatta",
+      "surname": "Foryou",
+      "full_name": "Nowatta Foryou",
+      "level": 53,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 1,
+      "rank_name": "Rank 1"
+    },
+    {
+      "name": "Tankbareass",
+      "surname": "Moonchicken",
+      "full_name": "Tankbareass Moonchicken",
+      "level": 52,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 1,
+      "rank_name": "Rank 1"
+    },
+    {
+      "name": "Cold",
+      "surname": "Calibre",
+      "full_name": "Cold Calibre",
+      "level": 36,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 1,
+      "rank_name": "Rank 1"
+    },
+    {
+      "name": "Papa",
+      "surname": "Marvin",
+      "full_name": "Papa Marvin",
+      "level": 31,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 1,
+      "rank_name": "Rank 1"
+    },
+    {
+      "name": "Shirabe",
+      "surname": "Tsukuyomi",
+      "full_name": "Shirabe Tsukuyomi",
+      "level": 31,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 4,
+      "rank_name": "Rank 4"
+    },
+    {
+      "name": "Deathsnuggle",
+      "surname": "Farmer",
+      "full_name": "Deathsnuggle Farmer",
+      "level": 29,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
+      "name": "Jackknife",
+      "surname": "Hammer",
+      "full_name": "Jackknife Hammer",
+      "level": 29,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 4,
+      "rank_name": "Rank 4"
+    },
+    {
+      "name": "Rikey",
+      "surname": "Bobby",
+      "full_name": "Rikey Bobby",
+      "level": 27,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 4,
+      "rank_name": "Rank 4"
+    },
+    {
+      "name": "Totesontotes",
+      "surname": "Ontotes",
+      "full_name": "Totesontotes Ontotes",
+      "level": 26,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
+      "name": "Jackknife",
+      "surname": "Warlock",
+      "full_name": "Jackknife Warlock",
+      "level": 25,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
+      "name": "Jackknife",
+      "surname": "Mage",
+      "full_name": "Jackknife Mage",
+      "level": 25,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
+      "name": "Jackknife",
+      "surname": "Moo",
+      "full_name": "Jackknife Moo",
+      "level": 24,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
+      "name": "Curse",
+      "surname": "Toomuch",
+      "full_name": "Curse Toomuch",
+      "level": 16,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
+      "name": "Jackknife",
+      "surname": "Druid",
+      "full_name": "Jackknife Druid",
+      "level": 14,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 4,
+      "rank_name": "Rank 4"
+    },
+    {
+      "name": "Trav",
+      "surname": "Titansbane",
+      "full_name": "Trav Titansbane",
+      "level": 13,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 4,
+      "rank_name": "Rank 4"
+    },
+    {
+      "name": "Rocketz",
+      "surname": "Gaming",
+      "full_name": "Rocketz Gaming",
+      "level": 12,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 3,
+      "rank_name": "Rank 3"
+    },
+    {
+      "name": "Mawr",
+      "surname": "Dawtz",
+      "full_name": "Mawr Dawtz",
+      "level": 10,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
+      "name": "Vulpes",
+      "surname": "Warlock",
+      "full_name": "Vulpes Warlock",
+      "level": 10,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
+      "name": "Vulpes",
+      "surname": "Warrior",
+      "full_name": "Vulpes Warrior",
+      "level": 10,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
+      "name": "Stonecold",
+      "surname": "Steveclawson",
+      "full_name": "Stonecold Steveclawson",
+      "level": 9,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 4,
+      "rank_name": "Rank 4"
+    },
+    {
+      "name": "Vulpes",
+      "surname": "Paladin",
+      "full_name": "Vulpes Paladin",
+      "level": 5,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
+      "name": "Jackknife",
+      "surname": "Boom",
+      "full_name": "Jackknife Boom",
+      "level": 4,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
+      "name": "Badkitty",
+      "surname": "Bad",
+      "full_name": "Badkitty Bad",
+      "level": 1,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
+      "name": "Deathsnuggle",
+      "surname": "Bank",
+      "full_name": "Deathsnuggle Bank",
+      "level": 1,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 1,
+      "rank_name": "Rank 1"
+    },
+    {
+      "name": "Mootrain",
+      "surname": "Mctankyface",
+      "full_name": "Mootrain Mctankyface",
+      "level": 1,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
+      "name": "Nores",
+      "surname": "Foryou",
+      "full_name": "Nores Foryou",
+      "level": 1,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
+      "name": "Pokepoke",
+      "surname": "Poof",
+      "full_name": "Pokepoke Poof",
+      "level": 1,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
+      "name": "Ponyboi",
+      "surname": "Nobubbleb",
+      "full_name": "Ponyboi Nobubbleb",
+      "level": 1,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
+      "name": "Tankbareass",
+      "surname": "Bank",
+      "full_name": "Tankbareass Bank",
+      "level": 1,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 1,
+      "rank_name": "Rank 1"
+    }
+  ]
+}

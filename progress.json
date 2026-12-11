@@ -1,0 +1,46 @@
+{
+  "guild": "Beautiful Chaos",
+  "updated": "2026-12-11T03:28:25.076560Z",
+  "source": "Blizzard Battle.net API (profile-forever)",
+  "note": "Encounter data is still sparse on Forever. For full rankings see Warcraft Logs / wowforeverprogress.com",
+  "members_checked": 2,
+  "progress": {},
+  "known_raids": {
+    "Barrow Deeps": {
+      "size": 10,
+      "bosses": 8,
+      "bosses_list": [
+        "Chillhowl",
+        "Elder Tangleclaw",
+        "Khalith the Dreadspinner",
+        "Well of Sorrow",
+        "Amethrax",
+        "Del'lynar Songwood",
+        "Ravus and Darlissa",
+        "Sonya Darkhallow"
+      ]
+    },
+    "Hyjal Summit": {
+      "size": 20,
+      "bosses": 13,
+      "bosses_list": [
+        "Bandalar",
+        "Time-Lost Battalion",
+        "Old Gloomlurker",
+        "Kathris the Haunted"
+      ]
+    },
+    "Onyxia's Lair": {
+      "size": 40,
+      "bosses": 1,
+      "bosses_list": [
+        "Onyxia"
+      ]
+    }
+  },
+  "links": {
+    "warcraft_logs": "https://www.warcraftlogs.com/",
+    "forever_progress": "https://wowforeverprogress.com/",
+    "foreverdb": "https://foreverdb.net/"
+  }
+}
