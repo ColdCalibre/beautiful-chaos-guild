@@ -33,7 +33,7 @@ jobs:
           BNET_REGION: us          # change to eu if needed
           GUILD_SLUG: beautiful-chaos
         run: python update_guild.py
-
+             python update_roster.py
       - name: Commit and push updated files
         run: |
           git config user.name "github-actions[bot]"
