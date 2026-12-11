@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raid Sign-Up | Beautiful Chaos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header></header>
+    <nav>
+        <ul>
+            <li><a href="index.html">About</a></li>
+            <li><a href="armory.html">Armory</a></li>
+            <li><a href="roster.html">Roster</a></li>
+            <li><a href="progress.html">Progress</a></li>
+            <li><a href="raid-signup.html">Raid Sign-Up</a></li>
+            <li><a href="recruit.html">Recruitment</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="raid-signup">
+        <h2>Raid Sign-Up</h2>
+        <p style="text-align:center; margin-bottom:1.5rem;">Sign up for the next raid. Use your exact in-game character name.</p>
+
+        <form id="raidForm" style="max-width:600px; margin:0 auto; background:rgba(42,10,61,0.4); padding:2rem; border-radius:15px; border:1px solid var(--purple);">
+            <div style="margin-bottom:1rem;">
+                <label for="charName" style="display:block; margin-bottom:0.4rem; color:var(--gold); font-weight:bold;">Character Name</label>
+                <input type="text" id="charName" name="character" required placeholder="Firstname Surname"
+                       style="width:100%; padding:12px; border-radius:6px; border:1px solid var(--purple); background:#1a0520; color:#fff;">
+            </div>
+
+            <div style="margin-bottom:1rem;">
+                <label for="raidDate" style="display:block; margin-bottom:0.4rem; color:var(--gold); font-weight:bold;">Raid Date</label>
+                <input type="date" id="raidDate" name="raidDate" required
+                       style="width:100%; padding:12px; border-radius:6px; border:1px solid var(--purple); background:#1a0520; color:#fff;">
+            </div>
+
+            <div style="margin-bottom:1.5rem;">
+                <label for="duration" style="display:block; margin-bottom:0.4rem; color:var(--gold); font-weight:bold;">How long will you be available?</label>
+                <select id="duration" name="duration" required
+                        style="width:100%; padding:12px; border-radius:6px; border:1px solid var(--purple); background:#1a0520; color:#fff;">
+                    <option value="">Select duration</option>
+                    <option value="1 hour">1 hour</option>
+                    <option value="2 hours">2 hours</option>
+                    <option value="3 hours">3 hours</option>
+                    <option value="4+ hours">4+ hours</option>
+                    <option value="Full raid">Full raid</option>
+                    <option value="Flexible">Flexible</option>
+                </select>
+            </div>
+
+            <div style="margin-bottom:1.5rem;">
+                <label style="display:block; margin-bottom:0.5rem; color:var(--gold); font-weight:bold;">Status</label>
+                <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+                    <label style="display:flex; align-items:center; gap:0.4rem; cursor:pointer;">
+                        <input type="radio" name="status" value="Going" required> Going
+                    </label>
+                    <label style="display:flex; align-items:center; gap:0.4rem; cursor:pointer;">
+                        <input type="radio" name="status" value="Tentative"> Tentative
+                    </label>
+                    <label style="display:flex; align-items:center; gap:0.4rem; cursor:pointer;">
+                        <input type="radio" name="status" value="Not Going"> Not Going
+                    </label>
+                </div>
+            </div>
+
+            <div style="margin-bottom:1.5rem;">
+                <label for="notes" style="display:block; margin-bottom:0.4rem; color:var(--gold); font-weight:bold;">Notes (optional)</label>
+                <textarea id="notes" name="notes" rows="3" placeholder="Role, availability, etc."
+                          style="width:100%; padding:12px; border-radius:6px; border:1px solid var(--purple); background:#1a0520; color:#fff;"></textarea>
+            </div>
+
+            <button type="submit" class="btn" style="width:100%; border:none; cursor:pointer;">Submit Sign-Up</button>
+            <p id="formMessage" style="text-align:center; margin-top:1rem; color:var(--gold);"></p>
+        </form>
+
+        <div style="text-align:center; margin-top:1.5rem; font-size:0.9rem; color:#aaa;">
+            <p>Sign-ups are sent directly to the guild Discord channel.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Beautiful Chaos • World of Warcraft: Forever • Normal Ruleset</p>
+        <p>Where beauty meets the storm in Azeroth Forever.</p>
+    </footer>
+
+    <script>
+        const DISCORD_WEBHOOK = "https://discord.com/api/webhooks/1580790390775349400/bC4dbhQedsvGzDxzosOQOOkiTSszC555f64mqSOogz8YvQqWzmMK_QCp4FyaxACzwsiA";
+
+        document.getElementById('raidForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            const form = e.target;
+            const messageEl = document.getElementById('formMessage');
+
+            const data = {
+                character: form.character.value.trim(),
+                raidDate: form.raidDate.value,
+                duration: form.duration.value,
+                status: form.status.value,
+                notes: form.notes.value.trim(),
+                timestamp: new Date().toISOString()
+            };
+
+            const color = data.status === "Going" ? 0x2ecc71 :
+                          data.status === "Tentative" ? 0xf1c40f :
+                          0xe74c3c;
+
+            const payload = {
+                embeds: [{
+                    title: "Raid Sign-Up",
+                    color: color,
+                    fields: [
+                        { name: "Character", value: data.character, inline: true },
+                        { name: "Status", value: data.status, inline: true },
+                        { name: "Raid Date", value: data.raidDate || "Not set", inline: true },
+                        { name: "Available For", value: data.duration || "Not set", inline: true },
+                        { name: "Notes", value: data.notes || "None", inline: false }
+                    ],
+                    timestamp: data.timestamp,
+                    footer: { text: "Beautiful Chaos • WoW Forever" }
+                }]
+            };
+
+            messageEl.textContent = "Sending…";
+
+            try {
+                const res = await fetch(DISCORD_WEBHOOK, {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify(payload)
+                });
+
+                if (!res.ok) throw new Error("Discord returned " + res.status);
+
+                let signups = JSON.parse(localStorage.getItem('raidSignups') || '[]');
+                signups = signups.filter(s => s.character.toLowerCase() !== data.character.toLowerCase());
+                signups.push(data);
+                localStorage.setItem('raidSignups', JSON.stringify(signups));
+
+                messageEl.textContent = `Thanks! ${data.character} marked as ${data.status}.`;
+                form.reset();
+            } catch (err) {
+                console.error(err);
+                messageEl.textContent = "Could not send to Discord. Check the webhook URL.";
+            }
+        });
+    </script>
+</body>
+</html>

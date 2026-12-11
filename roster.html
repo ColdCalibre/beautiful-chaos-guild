@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roster | Beautiful Chaos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header></header>
+    <nav>
+        <ul>
+            <li><a href="index.html">About</a></li>
+            <li><a href="armory.html">Armory</a></li>
+            <li><a href="roster.html">Roster</a></li>
+            <li><a href="progress.html">Progress</a></li>
+            <li><a href="raid-signup.html">Raid Sign-Up</a></li>
+            <li><a href="recruit.html">Recruitment</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="roster">
+        <h2>Guild Roster</h2>
+        <p style="text-align:center; margin-bottom:1rem;" id="roster-status">Beautiful Chaos — Normal ruleset</p>
+        <table class="roster-table">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Race</th>
+                    <th>Class</th>
+                    <th>Level</th>
+                    <th>Role / Notes</th>
+                </tr>
+            </thead>
+            <tbody id="roster-body">
+                <tr><td colspan="5" style="text-align:center; color:#aaa;">Loading roster...</td></tr>
+            </tbody>
+        </table>
+        <p style="text-align:center; margin-top:1rem; font-size:0.9rem; color:#aaa;" id="roster-meta"></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Beautiful Chaos • World of Warcraft: Forever • Normal Ruleset</p>
+        <p>Where beauty meets the storm in Azeroth Forever.</p>
+    </footer>
+
+    <script>
+        async function loadRoster() {
+            try {
+                const res = await fetch('roster.json');
+                if (!res.ok) throw new Error('No roster.json yet');
+                const data = await res.json();
+                const tbody = document.getElementById('roster-body');
+                const status = document.getElementById('roster-status');
+                const meta = document.getElementById('roster-meta');
+
+                status.textContent = `${data.guild || 'Beautiful Chaos'} — ${data.ruleset || 'Normal'} ruleset`;
+                meta.textContent = `${data.member_count || 0} members • Updated ${data.updated ? new Date(data.updated).toLocaleString() : 'recently'}`;
+
+                const rows = (data.members || []).slice(0, 80).map(m =>
+                    `<tr>
+                        <td>${m.full_name || m.name}</td>
+                        <td>${m.race || '—'}</td>
+                        <td>${m.class || '—'}</td>
+                        <td>${m.level || '—'}</td>
+                        <td>${m.rank_name || '—'}</td>
+                    </tr>`
+                ).join('');
+                tbody.innerHTML = rows || '<tr><td colspan="5" style="text-align:center;">No members found</td></tr>';
+            } catch (e) {
+                document.getElementById('roster-status').textContent = 'Roster will appear after the first update';
+                document.getElementById('roster-body').innerHTML = '<tr><td colspan="5" style="text-align:center; color:#aaa;">Run update_guild.py or wait for the GitHub Action</td></tr>';
+            }
+        }
+        loadRoster();
+    </script>
+</body>
+</html>

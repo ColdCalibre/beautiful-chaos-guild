@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progress | Beautiful Chaos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header></header>
+    <nav>
+        <ul>
+            <li><a href="index.html">About</a></li>
+            <li><a href="armory.html">Armory</a></li>
+            <li><a href="roster.html">Roster</a></li>
+            <li><a href="progress.html">Progress</a></li>
+            <li><a href="raid-signup.html">Raid Sign-Up</a></li>
+            <li><a href="recruit.html">Recruitment</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="progress">
+        <h2>Raid Progress</h2>
+        <p style="text-align:center; margin-bottom:1.5rem;" id="progress-status">
+            Tracking Barrow Deeps (10), Hyjal Summit (20), and Onyxia's Lair (40).
+        </p>
+        <div id="progress-content" style="text-align:center; padding:2rem; background:rgba(42,10,61,0.4); border-radius:10px; border:1px solid var(--purple);">
+            <p>Loading progress...</p>
+        </div>
+        <div style="display:flex; justify-content:center; gap:1rem; flex-wrap:wrap; margin-top:1.5rem;">
+            <a href="https://wowforeverprogress.com/" target="_blank" class="btn">WoW Forever Progress</a>
+            <a href="https://www.warcraftlogs.com/" target="_blank" class="btn">Warcraft Logs</a>
+            <a href="https://foreverdb.net/" target="_blank" class="btn">ForeverDB</a>
+        </div>
+        <p style="text-align:center; margin-top:1rem; font-size:0.9rem; color:#aaa;">
+            Upload your logs to Warcraft Logs and claim the guild on Progress for full rankings.
+        </p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Beautiful Chaos • World of Warcraft: Forever • Normal Ruleset</p>
+        <p>Where beauty meets the storm in Azeroth Forever.</p>
+    </footer>
+
+    <script>
+        async function loadProgress() {
+            try {
+                const res = await fetch('progress.json');
+                if (!res.ok) throw new Error('No progress.json yet');
+                const data = await res.json();
+                const container = document.getElementById('progress-content');
+                const status = document.getElementById('progress-status');
+
+                status.textContent = `Last checked: ${data.updated ? new Date(data.updated).toLocaleString() : 'recently'}`;
+
+                const progress = data.progress || {};
+                const keys = Object.keys(progress);
+                if (keys.length === 0) {
+                    container.innerHTML = `
+                        <p>No raid kills found in the Blizzard API yet.</p>
+                        <p style="margin-top:0.5rem; color:#aaa;">Encounters are still sparse on Forever. Full rankings live on the sites below.</p>
+                    `;
+                } else {
+                    let html = '<table class="roster-table" style="margin:0 auto; max-width:600px;"><thead><tr><th>Instance</th><th>Bosses Killed</th></tr></thead><tbody>';
+                    for (const inst of keys) {
+                        const p = progress[inst];
+                        const names = (p.killed || []).slice(0, 5).join(', ');
+                        html += `<tr><td>${inst}</td><td>${p.count || 0}${names ? ' (' + names + ')' : ''}</td></tr>`;
+                    }
+                    html += '</tbody></table>';
+                    container.innerHTML = html;
+                }
+            } catch (e) {
+                document.getElementById('progress-content').innerHTML = '<p>Progress data will appear after the first update.</p>';
+            }
+        }
+        loadProgress();
+    </script>
+</body>
+</html>
