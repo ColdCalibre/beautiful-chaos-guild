@@ -3,7 +3,7 @@
   "ruleset": "Normal",
   "faction": "Horde",
   "member_count": 32,
-  "updated": "2026-12-11T05:14:37.128962Z",
+  "updated": "2026-12-11T07:11:15.687302Z",
   "members": [
     {
       "name": "Death",
@@ -86,6 +86,16 @@
       "rank_name": "Rank 4"
     },
     {
+      "name": "Jackknife",
+      "surname": "Hammer",
+      "full_name": "Jackknife Hammer",
+      "level": 30,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 4,
+      "rank_name": "Rank 4"
+    },
+    {
       "name": "Deathsnuggle",
       "surname": "Farmer",
       "full_name": "Deathsnuggle Farmer",
@@ -96,20 +106,10 @@
       "rank_name": "Rank 2"
     },
     {
-      "name": "Jackknife",
-      "surname": "Hammer",
-      "full_name": "Jackknife Hammer",
-      "level": 29,
-      "class": "Unknown",
-      "race": "Unknown",
-      "rank": 4,
-      "rank_name": "Rank 4"
-    },
-    {
       "name": "Rikey",
       "surname": "Bobby",
       "full_name": "Rikey Bobby",
-      "level": 27,
+      "level": 29,
       "class": "Unknown",
       "race": "Unknown",
       "rank": 4,
@@ -196,6 +196,16 @@
       "rank_name": "Rank 3"
     },
     {
+      "name": "Stonecold",
+      "surname": "Steveclawson",
+      "full_name": "Stonecold Steveclawson",
+      "level": 12,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 4,
+      "rank_name": "Rank 4"
+    },
+    {
       "name": "Mawr",
       "surname": "Dawtz",
       "full_name": "Mawr Dawtz",
@@ -226,20 +236,10 @@
       "rank_name": "Rank 2"
     },
     {
-      "name": "Stonecold",
-      "surname": "Steveclawson",
-      "full_name": "Stonecold Steveclawson",
-      "level": 9,
-      "class": "Unknown",
-      "race": "Unknown",
-      "rank": 4,
-      "rank_name": "Rank 4"
-    },
-    {
       "name": "Vulpes",
       "surname": "Paladin",
       "full_name": "Vulpes Paladin",
-      "level": 5,
+      "level": 10,
       "class": "Unknown",
       "race": "Unknown",
       "rank": 2,
