@@ -3,7 +3,7 @@
   "ruleset": "Normal",
   "faction": "Horde",
   "member_count": 31,
-  "updated": "2026-12-12T02:16:32.065855Z",
+  "updated": "2026-12-12T04:00:32.170449Z",
   "members": [
     {
       "name": "Death",
@@ -66,24 +66,24 @@
       "rank_name": "Rank 1"
     },
     {
-      "name": "Papa",
-      "surname": "Marvin",
-      "full_name": "Papa Marvin",
-      "level": 31,
-      "class": "Druid",
-      "race": "Tauren",
-      "rank": 1,
-      "rank_name": "Rank 1"
-    },
-    {
       "name": "Shirabe",
       "surname": "Tsukuyomi",
       "full_name": "Shirabe Tsukuyomi",
-      "level": 31,
+      "level": 33,
       "class": "Shaman",
       "race": "Windshaper Skyborne",
       "rank": 4,
       "rank_name": "Rank 4"
+    },
+    {
+      "name": "Papa",
+      "surname": "Marvin",
+      "full_name": "Papa Marvin",
+      "level": 32,
+      "class": "Druid",
+      "race": "Tauren",
+      "rank": 1,
+      "rank_name": "Rank 1"
     },
     {
       "name": "Jackknife",
@@ -159,7 +159,7 @@
       "name": "Stonecold",
       "surname": "Steveclawson",
       "full_name": "Stonecold Steveclawson",
-      "level": 18,
+      "level": 20,
       "class": "Druid",
       "race": "Tauren",
       "rank": 4,
