@@ -3,7 +3,7 @@
   "ruleset": "Normal",
   "faction": "Horde",
   "member_count": 31,
-  "updated": "2026-12-11T22:39:05.572443Z",
+  "updated": "2026-12-12T00:00:28.347198Z",
   "members": [
     {
       "name": "Death",
@@ -29,7 +29,7 @@
       "name": "Vulpes",
       "surname": "Rogue",
       "full_name": "Vulpes Rogue",
-      "level": 56,
+      "level": 57,
       "class": "Rogue",
       "race": "Troll",
       "rank": 1,
@@ -39,7 +39,7 @@
       "name": "Nowatta",
       "surname": "Foryou",
       "full_name": "Nowatta Foryou",
-      "level": 54,
+      "level": 55,
       "class": "Mage",
       "race": "Undead",
       "rank": 1,
@@ -49,7 +49,7 @@
       "name": "Tankbareass",
       "surname": "Moonchicken",
       "full_name": "Tankbareass Moonchicken",
-      "level": 54,
+      "level": 55,
       "class": "Druid",
       "race": "Tauren",
       "rank": 1,
@@ -156,6 +156,16 @@
       "rank_name": "Rank 2"
     },
     {
+      "name": "Stonecold",
+      "surname": "Steveclawson",
+      "full_name": "Stonecold Steveclawson",
+      "level": 18,
+      "class": "Druid",
+      "race": "Tauren",
+      "rank": 4,
+      "rank_name": "Rank 4"
+    },
+    {
       "name": "Curse",
       "surname": "Toomuch",
       "full_name": "Curse Toomuch",
@@ -164,16 +174,6 @@
       "race": "Orc",
       "rank": 2,
       "rank_name": "Rank 2"
-    },
-    {
-      "name": "Stonecold",
-      "surname": "Steveclawson",
-      "full_name": "Stonecold Steveclawson",
-      "level": 16,
-      "class": "Druid",
-      "race": "Tauren",
-      "rank": 4,
-      "rank_name": "Rank 4"
     },
     {
       "name": "Jackknife",
