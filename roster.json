@@ -3,7 +3,7 @@
   "ruleset": "Normal",
   "faction": "Horde",
   "member_count": 31,
-  "updated": "2026-12-12T06:02:43.963846Z",
+  "updated": "2026-12-12T08:17:00.421274Z",
   "members": [
     {
       "name": "Death",
@@ -39,7 +39,7 @@
       "name": "Nowatta",
       "surname": "Foryou",
       "full_name": "Nowatta Foryou",
-      "level": 55,
+      "level": 56,
       "class": "Mage",
       "race": "Undead",
       "rank": 1,
@@ -96,6 +96,16 @@
       "rank_name": "Rank 4"
     },
     {
+      "name": "Rikey",
+      "surname": "Bobby",
+      "full_name": "Rikey Bobby",
+      "level": 30,
+      "class": "Druid",
+      "race": "Tauren",
+      "rank": 4,
+      "rank_name": "Rank 4"
+    },
+    {
       "name": "Deathsnuggle",
       "surname": "Farmer",
       "full_name": "Deathsnuggle Farmer",
@@ -104,16 +114,6 @@
       "race": "Tauren",
       "rank": 2,
       "rank_name": "Rank 2"
-    },
-    {
-      "name": "Rikey",
-      "surname": "Bobby",
-      "full_name": "Rikey Bobby",
-      "level": 29,
-      "class": "Druid",
-      "race": "Tauren",
-      "rank": 4,
-      "rank_name": "Rank 4"
     },
     {
       "name": "Totesontotes",
@@ -159,7 +159,7 @@
       "name": "Stonecold",
       "surname": "Steveclawson",
       "full_name": "Stonecold Steveclawson",
-      "level": 20,
+      "level": 23,
       "class": "Druid",
       "race": "Tauren",
       "rank": 4,
