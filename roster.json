@@ -3,7 +3,7 @@
   "ruleset": "Normal",
   "faction": "Horde",
   "member_count": 32,
-  "updated": "2026-12-13T09:19:43.472712Z",
+  "updated": "2026-12-13T10:55:53.156473Z",
   "members": [
     {
       "name": "Death",
@@ -36,22 +36,22 @@
       "rank_name": "Rank 1"
     },
     {
+      "name": "Tankbareass",
+      "surname": "Moonchicken",
+      "full_name": "Tankbareass Moonchicken",
+      "level": 57,
+      "class": "Druid",
+      "race": "Tauren",
+      "rank": 1,
+      "rank_name": "Rank 1"
+    },
+    {
       "name": "Nowatta",
       "surname": "Foryou",
       "full_name": "Nowatta Foryou",
       "level": 56,
       "class": "Mage",
       "race": "Undead",
-      "rank": 1,
-      "rank_name": "Rank 1"
-    },
-    {
-      "name": "Tankbareass",
-      "surname": "Moonchicken",
-      "full_name": "Tankbareass Moonchicken",
-      "level": 56,
-      "class": "Druid",
-      "race": "Tauren",
       "rank": 1,
       "rank_name": "Rank 1"
     },
@@ -76,6 +76,16 @@
       "rank_name": "Rank 2"
     },
     {
+      "name": "Rikey",
+      "surname": "Bobby",
+      "full_name": "Rikey Bobby",
+      "level": 35,
+      "class": "Druid",
+      "race": "Tauren",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
       "name": "Jackknife",
       "surname": "Hammer",
       "full_name": "Jackknife Hammer",
@@ -86,20 +96,20 @@
       "rank_name": "Rank 1"
     },
     {
-      "name": "Rikey",
-      "surname": "Bobby",
-      "full_name": "Rikey Bobby",
-      "level": 34,
-      "class": "Druid",
-      "race": "Tauren",
-      "rank": 2,
-      "rank_name": "Rank 2"
-    },
-    {
       "name": "Papa",
       "surname": "Marvin",
       "full_name": "Papa Marvin",
       "level": 32,
+      "class": "Druid",
+      "race": "Tauren",
+      "rank": 1,
+      "rank_name": "Rank 1"
+    },
+    {
+      "name": "Stonecold",
+      "surname": "Steveclawson",
+      "full_name": "Stonecold Steveclawson",
+      "level": 31,
       "class": "Druid",
       "race": "Tauren",
       "rank": 1,
@@ -114,16 +124,6 @@
       "race": "Tauren",
       "rank": 2,
       "rank_name": "Rank 2"
-    },
-    {
-      "name": "Stonecold",
-      "surname": "Steveclawson",
-      "full_name": "Stonecold Steveclawson",
-      "level": 30,
-      "class": "Druid",
-      "race": "Tauren",
-      "rank": 1,
-      "rank_name": "Rank 1"
     },
     {
       "name": "Totesontotes",
