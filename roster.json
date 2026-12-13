@@ -3,7 +3,7 @@
   "ruleset": "Normal",
   "faction": "Horde",
   "member_count": 32,
-  "updated": "2026-12-13T19:48:27.334315Z",
+  "updated": "2026-12-13T20:53:36.332544Z",
   "members": [
     {
       "name": "Death",
@@ -56,6 +56,16 @@
       "rank_name": "Rank 1"
     },
     {
+      "name": "Shirabe",
+      "surname": "Tsukuyomi",
+      "full_name": "Shirabe Tsukuyomi",
+      "level": 37,
+      "class": "Shaman",
+      "race": "Windshaper Skyborne",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
       "name": "Cold",
       "surname": "Calibre",
       "full_name": "Cold Calibre",
@@ -66,14 +76,14 @@
       "rank_name": "Rank 2"
     },
     {
-      "name": "Shirabe",
-      "surname": "Tsukuyomi",
-      "full_name": "Shirabe Tsukuyomi",
-      "level": 36,
-      "class": "Shaman",
-      "race": "Windshaper Skyborne",
-      "rank": 2,
-      "rank_name": "Rank 2"
+      "name": "Jackknife",
+      "surname": "Hammer",
+      "full_name": "Jackknife Hammer",
+      "level": 35,
+      "class": "Paladin",
+      "race": "Undead",
+      "rank": 1,
+      "rank_name": "Rank 1"
     },
     {
       "name": "Rikey",
@@ -86,12 +96,12 @@
       "rank_name": "Rank 2"
     },
     {
-      "name": "Jackknife",
-      "surname": "Hammer",
-      "full_name": "Jackknife Hammer",
-      "level": 34,
-      "class": "Paladin",
-      "race": "Undead",
+      "name": "Stonecold",
+      "surname": "Steveclawson",
+      "full_name": "Stonecold Steveclawson",
+      "level": 33,
+      "class": "Druid",
+      "race": "Tauren",
       "rank": 1,
       "rank_name": "Rank 1"
     },
@@ -99,16 +109,6 @@
       "name": "Papa",
       "surname": "Marvin",
       "full_name": "Papa Marvin",
-      "level": 32,
-      "class": "Druid",
-      "race": "Tauren",
-      "rank": 1,
-      "rank_name": "Rank 1"
-    },
-    {
-      "name": "Stonecold",
-      "surname": "Steveclawson",
-      "full_name": "Stonecold Steveclawson",
       "level": 32,
       "class": "Druid",
       "race": "Tauren",
