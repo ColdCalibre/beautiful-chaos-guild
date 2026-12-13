@@ -3,7 +3,7 @@
   "ruleset": "Normal",
   "faction": "Horde",
   "member_count": 32,
-  "updated": "2026-12-13T12:04:37.437981Z",
+  "updated": "2026-12-13T13:57:25.264202Z",
   "members": [
     {
       "name": "Death",
@@ -109,7 +109,7 @@
       "name": "Stonecold",
       "surname": "Steveclawson",
       "full_name": "Stonecold Steveclawson",
-      "level": 31,
+      "level": 32,
       "class": "Druid",
       "race": "Tauren",
       "rank": 1,
