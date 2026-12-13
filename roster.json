@@ -3,7 +3,7 @@
   "ruleset": "Normal",
   "faction": "Horde",
   "member_count": 32,
-  "updated": "2026-12-13T04:47:49.417466Z",
+  "updated": "2026-12-13T07:02:05.945614Z",
   "members": [
     {
       "name": "Death",
@@ -69,19 +69,9 @@
       "name": "Shirabe",
       "surname": "Tsukuyomi",
       "full_name": "Shirabe Tsukuyomi",
-      "level": 35,
+      "level": 36,
       "class": "Shaman",
       "race": "Windshaper Skyborne",
-      "rank": 2,
-      "rank_name": "Rank 2"
-    },
-    {
-      "name": "Rikey",
-      "surname": "Bobby",
-      "full_name": "Rikey Bobby",
-      "level": 33,
-      "class": "Druid",
-      "race": "Tauren",
       "rank": 2,
       "rank_name": "Rank 2"
     },
@@ -89,11 +79,21 @@
       "name": "Jackknife",
       "surname": "Hammer",
       "full_name": "Jackknife Hammer",
-      "level": 32,
+      "level": 34,
       "class": "Paladin",
       "race": "Undead",
       "rank": 1,
       "rank_name": "Rank 1"
+    },
+    {
+      "name": "Rikey",
+      "surname": "Bobby",
+      "full_name": "Rikey Bobby",
+      "level": 34,
+      "class": "Druid",
+      "race": "Tauren",
+      "rank": 2,
+      "rank_name": "Rank 2"
     },
     {
       "name": "Papa",
@@ -109,7 +109,7 @@
       "name": "Deathsnuggle",
       "surname": "Farmer",
       "full_name": "Deathsnuggle Farmer",
-      "level": 29,
+      "level": 30,
       "class": "Hunter",
       "race": "Tauren",
       "rank": 2,
@@ -119,7 +119,7 @@
       "name": "Stonecold",
       "surname": "Steveclawson",
       "full_name": "Stonecold Steveclawson",
-      "level": 27,
+      "level": 30,
       "class": "Druid",
       "race": "Tauren",
       "rank": 1,
