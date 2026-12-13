@@ -2,8 +2,8 @@
   "guild": "Beautiful Chaos",
   "ruleset": "Normal",
   "faction": "Horde",
-  "member_count": 31,
-  "updated": "2026-12-13T00:41:20.209192Z",
+  "member_count": 32,
+  "updated": "2026-12-13T02:45:03.836616Z",
   "members": [
     {
       "name": "Death",
@@ -29,7 +29,7 @@
       "name": "Vulpes",
       "surname": "Rogue",
       "full_name": "Vulpes Rogue",
-      "level": 57,
+      "level": 58,
       "class": "Rogue",
       "race": "Troll",
       "rank": 1,
@@ -69,9 +69,19 @@
       "name": "Shirabe",
       "surname": "Tsukuyomi",
       "full_name": "Shirabe Tsukuyomi",
-      "level": 34,
+      "level": 35,
       "class": "Shaman",
       "race": "Windshaper Skyborne",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
+      "name": "Rikey",
+      "surname": "Bobby",
+      "full_name": "Rikey Bobby",
+      "level": 33,
+      "class": "Druid",
+      "race": "Tauren",
       "rank": 2,
       "rank_name": "Rank 2"
     },
@@ -96,16 +106,6 @@
       "rank_name": "Rank 1"
     },
     {
-      "name": "Rikey",
-      "surname": "Bobby",
-      "full_name": "Rikey Bobby",
-      "level": 31,
-      "class": "Druid",
-      "race": "Tauren",
-      "rank": 2,
-      "rank_name": "Rank 2"
-    },
-    {
       "name": "Deathsnuggle",
       "surname": "Farmer",
       "full_name": "Deathsnuggle Farmer",
@@ -119,7 +119,7 @@
       "name": "Stonecold",
       "surname": "Steveclawson",
       "full_name": "Stonecold Steveclawson",
-      "level": 26,
+      "level": 27,
       "class": "Druid",
       "race": "Tauren",
       "rank": 1,
@@ -299,6 +299,16 @@
       "name": "Pokepoke",
       "surname": "Poof",
       "full_name": "Pokepoke Poof",
+      "level": 1,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
+      "name": "Snuggles",
+      "surname": "Herbs",
+      "full_name": "Snuggles Herbs",
       "level": 1,
       "class": "Unknown",
       "race": "Unknown",
