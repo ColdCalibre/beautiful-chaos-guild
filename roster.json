@@ -3,7 +3,7 @@
   "ruleset": "Normal",
   "faction": "Horde",
   "member_count": 32,
-  "updated": "2026-12-14T06:34:50.740267Z",
+  "updated": "2026-12-14T09:36:59.256355Z",
   "members": [
     {
       "name": "Death",
@@ -69,7 +69,7 @@
       "name": "Jackknife",
       "surname": "Hammer",
       "full_name": "Jackknife Hammer",
-      "level": 37,
+      "level": 38,
       "class": "Paladin",
       "race": "Undead",
       "rank": 1,
@@ -79,7 +79,7 @@
       "name": "Rikey",
       "surname": "Bobby",
       "full_name": "Rikey Bobby",
-      "level": 37,
+      "level": 38,
       "class": "Druid",
       "race": "Tauren",
       "rank": 2,
