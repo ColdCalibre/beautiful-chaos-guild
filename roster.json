@@ -3,7 +3,7 @@
   "ruleset": "Normal",
   "faction": "Horde",
   "member_count": 32,
-  "updated": "2026-12-14T04:19:54.106724Z",
+  "updated": "2026-12-14T06:34:50.740267Z",
   "members": [
     {
       "name": "Death",
@@ -36,6 +36,16 @@
       "rank_name": "Rank 1"
     },
     {
+      "name": "Nowatta",
+      "surname": "Foryou",
+      "full_name": "Nowatta Foryou",
+      "level": 57,
+      "class": "Mage",
+      "race": "Undead",
+      "rank": 1,
+      "rank_name": "Rank 1"
+    },
+    {
       "name": "Tankbareass",
       "surname": "Moonchicken",
       "full_name": "Tankbareass Moonchicken",
@@ -46,22 +56,32 @@
       "rank_name": "Rank 1"
     },
     {
-      "name": "Nowatta",
-      "surname": "Foryou",
-      "full_name": "Nowatta Foryou",
-      "level": 56,
-      "class": "Mage",
+      "name": "Shirabe",
+      "surname": "Tsukuyomi",
+      "full_name": "Shirabe Tsukuyomi",
+      "level": 40,
+      "class": "Shaman",
+      "race": "Windshaper Skyborne",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
+      "name": "Jackknife",
+      "surname": "Hammer",
+      "full_name": "Jackknife Hammer",
+      "level": 37,
+      "class": "Paladin",
       "race": "Undead",
       "rank": 1,
       "rank_name": "Rank 1"
     },
     {
-      "name": "Shirabe",
-      "surname": "Tsukuyomi",
-      "full_name": "Shirabe Tsukuyomi",
-      "level": 39,
-      "class": "Shaman",
-      "race": "Windshaper Skyborne",
+      "name": "Rikey",
+      "surname": "Bobby",
+      "full_name": "Rikey Bobby",
+      "level": 37,
+      "class": "Druid",
+      "race": "Tauren",
       "rank": 2,
       "rank_name": "Rank 2"
     },
@@ -72,26 +92,6 @@
       "level": 36,
       "class": "Warlock",
       "race": "Orc",
-      "rank": 2,
-      "rank_name": "Rank 2"
-    },
-    {
-      "name": "Jackknife",
-      "surname": "Hammer",
-      "full_name": "Jackknife Hammer",
-      "level": 36,
-      "class": "Paladin",
-      "race": "Undead",
-      "rank": 1,
-      "rank_name": "Rank 1"
-    },
-    {
-      "name": "Rikey",
-      "surname": "Bobby",
-      "full_name": "Rikey Bobby",
-      "level": 36,
-      "class": "Druid",
-      "race": "Tauren",
       "rank": 2,
       "rank_name": "Rank 2"
     },
