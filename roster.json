@@ -3,7 +3,7 @@
   "ruleset": "Normal",
   "faction": "Horde",
   "member_count": 32,
-  "updated": "2026-12-15T20:45:32.238276Z",
+  "updated": "2026-12-15T22:10:44.561512Z",
   "members": [
     {
       "name": "Death",
@@ -29,7 +29,7 @@
       "name": "Vulpes",
       "surname": "Rogue",
       "full_name": "Vulpes Rogue",
-      "level": 59,
+      "level": 60,
       "class": "Rogue",
       "race": "Troll",
       "rank": 1,
