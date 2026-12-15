@@ -3,7 +3,7 @@
   "ruleset": "Normal",
   "faction": "Horde",
   "member_count": 32,
-  "updated": "2026-12-15T00:46:29.323506Z",
+  "updated": "2026-12-15T02:42:45.611300Z",
   "members": [
     {
       "name": "Death",
@@ -56,20 +56,10 @@
       "rank_name": "Rank 1"
     },
     {
-      "name": "Shirabe",
-      "surname": "Tsukuyomi",
-      "full_name": "Shirabe Tsukuyomi",
-      "level": 40,
-      "class": "Shaman",
-      "race": "Windshaper Skyborne",
-      "rank": 2,
-      "rank_name": "Rank 2"
-    },
-    {
       "name": "Jackknife",
       "surname": "Hammer",
       "full_name": "Jackknife Hammer",
-      "level": 39,
+      "level": 40,
       "class": "Paladin",
       "race": "Undead",
       "rank": 1,
@@ -79,9 +69,19 @@
       "name": "Rikey",
       "surname": "Bobby",
       "full_name": "Rikey Bobby",
-      "level": 39,
+      "level": 40,
       "class": "Druid",
       "race": "Tauren",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
+      "name": "Shirabe",
+      "surname": "Tsukuyomi",
+      "full_name": "Shirabe Tsukuyomi",
+      "level": 40,
+      "class": "Shaman",
+      "race": "Windshaper Skyborne",
       "rank": 2,
       "rank_name": "Rank 2"
     },
