@@ -3,7 +3,7 @@
   "ruleset": "Normal",
   "faction": "Horde",
   "member_count": 32,
-  "updated": "2026-12-15T08:59:59.645938Z",
+  "updated": "2026-12-15T10:48:11.570498Z",
   "members": [
     {
       "name": "Death",
@@ -26,22 +26,22 @@
       "rank_name": "Rank 2"
     },
     {
+      "name": "Vulpes",
+      "surname": "Rogue",
+      "full_name": "Vulpes Rogue",
+      "level": 59,
+      "class": "Rogue",
+      "race": "Troll",
+      "rank": 1,
+      "rank_name": "Rank 1"
+    },
+    {
       "name": "Nowatta",
       "surname": "Foryou",
       "full_name": "Nowatta Foryou",
       "level": 58,
       "class": "Mage",
       "race": "Undead",
-      "rank": 1,
-      "rank_name": "Rank 1"
-    },
-    {
-      "name": "Vulpes",
-      "surname": "Rogue",
-      "full_name": "Vulpes Rogue",
-      "level": 58,
-      "class": "Rogue",
-      "race": "Troll",
       "rank": 1,
       "rank_name": "Rank 1"
     },
@@ -59,7 +59,7 @@
       "name": "Jackknife",
       "surname": "Hammer",
       "full_name": "Jackknife Hammer",
-      "level": 40,
+      "level": 42,
       "class": "Paladin",
       "race": "Undead",
       "rank": 1,
@@ -69,7 +69,7 @@
       "name": "Rikey",
       "surname": "Bobby",
       "full_name": "Rikey Bobby",
-      "level": 40,
+      "level": 42,
       "class": "Druid",
       "race": "Tauren",
       "rank": 2,
@@ -80,8 +80,8 @@
       "surname": "Tsukuyomi",
       "full_name": "Shirabe Tsukuyomi",
       "level": 40,
-      "class": "Unknown",
-      "race": "Unknown",
+      "class": "Shaman",
+      "race": "Windshaper Skyborne",
       "rank": 2,
       "rank_name": "Rank 2"
     },
@@ -90,8 +90,8 @@
       "surname": "Steveclawson",
       "full_name": "Stonecold Steveclawson",
       "level": 37,
-      "class": "Unknown",
-      "race": "Unknown",
+      "class": "Druid",
+      "race": "Tauren",
       "rank": 1,
       "rank_name": "Rank 1"
     },
