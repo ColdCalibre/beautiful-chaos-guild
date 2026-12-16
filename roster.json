@@ -3,7 +3,7 @@
   "ruleset": "Normal",
   "faction": "Horde",
   "member_count": 33,
-  "updated": "2026-12-16T22:32:05.282902Z",
+  "updated": "2026-12-16T23:29:28.174725Z",
   "members": [
     {
       "name": "Death",
@@ -250,8 +250,8 @@
       "surname": "Mooth",
       "full_name": "Cassandra Mooth",
       "level": 9,
-      "class": "Unknown",
-      "race": "Unknown",
+      "class": "Hunter",
+      "race": "Tauren",
       "rank": 4,
       "rank_name": "Rank 4"
     },
