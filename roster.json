@@ -2,8 +2,8 @@
   "guild": "Beautiful Chaos",
   "ruleset": "Normal",
   "faction": "Horde",
-  "member_count": 32,
-  "updated": "2026-12-16T20:37:41.104380Z",
+  "member_count": 33,
+  "updated": "2026-12-16T21:36:00.413519Z",
   "members": [
     {
       "name": "Death",
@@ -59,7 +59,7 @@
       "name": "Jackknife",
       "surname": "Hammer",
       "full_name": "Jackknife Hammer",
-      "level": 45,
+      "level": 46,
       "class": "Paladin",
       "race": "Undead",
       "rank": 1,
@@ -69,7 +69,7 @@
       "name": "Rikey",
       "surname": "Bobby",
       "full_name": "Rikey Bobby",
-      "level": 45,
+      "level": 46,
       "class": "Druid",
       "race": "Tauren",
       "rank": 2,
@@ -206,6 +206,16 @@
       "rank_name": "Rank 3"
     },
     {
+      "name": "Vulpes",
+      "surname": "Paladin",
+      "full_name": "Vulpes Paladin",
+      "level": 11,
+      "class": "Paladin",
+      "race": "Undead",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
       "name": "Mawr",
       "surname": "Dawtz",
       "full_name": "Mawr Dawtz",
@@ -236,14 +246,14 @@
       "rank_name": "Rank 2"
     },
     {
-      "name": "Vulpes",
-      "surname": "Paladin",
-      "full_name": "Vulpes Paladin",
-      "level": 10,
-      "class": "Paladin",
-      "race": "Undead",
-      "rank": 2,
-      "rank_name": "Rank 2"
+      "name": "Cassandra",
+      "surname": "Mooth",
+      "full_name": "Cassandra Mooth",
+      "level": 9,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 4,
+      "rank_name": "Rank 4"
     },
     {
       "name": "Jackknife",
