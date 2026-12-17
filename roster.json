@@ -3,7 +3,7 @@
   "ruleset": "Normal",
   "faction": "Horde",
   "member_count": 34,
-  "updated": "2026-12-17T15:37:30.138066Z",
+  "updated": "2026-12-17T16:38:31.246819Z",
   "members": [
     {
       "name": "Death",
@@ -26,22 +26,22 @@
       "rank_name": "Rank 2"
     },
     {
+      "name": "Nowatta",
+      "surname": "Foryou",
+      "full_name": "Nowatta Foryou",
+      "level": 60,
+      "class": "Mage",
+      "race": "Undead",
+      "rank": 1,
+      "rank_name": "Rank 1"
+    },
+    {
       "name": "Vulpes",
       "surname": "Rogue",
       "full_name": "Vulpes Rogue",
       "level": 60,
       "class": "Rogue",
       "race": "Troll",
-      "rank": 1,
-      "rank_name": "Rank 1"
-    },
-    {
-      "name": "Nowatta",
-      "surname": "Foryou",
-      "full_name": "Nowatta Foryou",
-      "level": 59,
-      "class": "Mage",
-      "race": "Undead",
       "rank": 1,
       "rank_name": "Rank 1"
     },
@@ -89,7 +89,7 @@
       "name": "Stonecold",
       "surname": "Steveclawson",
       "full_name": "Stonecold Steveclawson",
-      "level": 38,
+      "level": 40,
       "class": "Druid",
       "race": "Tauren",
       "rank": 1,
@@ -217,6 +217,16 @@
     },
     {
       "name": "Vulpes",
+      "surname": "Warrior",
+      "full_name": "Vulpes Warrior",
+      "level": 11,
+      "class": "Warrior",
+      "race": "Tauren",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
+      "name": "Vulpes",
       "surname": "Paladin",
       "full_name": "Vulpes Paladin",
       "level": 11,
@@ -242,16 +252,6 @@
       "level": 10,
       "class": "Warlock",
       "race": "Undead",
-      "rank": 2,
-      "rank_name": "Rank 2"
-    },
-    {
-      "name": "Vulpes",
-      "surname": "Warrior",
-      "full_name": "Vulpes Warrior",
-      "level": 10,
-      "class": "Warrior",
-      "race": "Tauren",
       "rank": 2,
       "rank_name": "Rank 2"
     },

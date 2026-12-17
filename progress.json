@@ -1,9 +1,9 @@
 {
   "guild": "Beautiful Chaos",
-  "updated": "2026-12-17T15:37:30.138066Z",
+  "updated": "2026-12-17T16:38:31.246819Z",
   "source": "Blizzard Battle.net API (profile-forever)",
   "note": "Encounter data is still sparse on Forever. For full rankings see Warcraft Logs / wowforeverprogress.com",
-  "members_checked": 3,
+  "members_checked": 4,
   "progress": {},
   "known_raids": {
     "Barrow Deeps": {
