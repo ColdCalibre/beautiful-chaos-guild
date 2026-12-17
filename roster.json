@@ -2,8 +2,8 @@
   "guild": "Beautiful Chaos",
   "ruleset": "Normal",
   "faction": "Horde",
-  "member_count": 33,
-  "updated": "2026-12-17T00:05:08.100361Z",
+  "member_count": 34,
+  "updated": "2026-12-17T01:32:29.357762Z",
   "members": [
     {
       "name": "Death",
@@ -56,6 +56,16 @@
       "rank_name": "Rank 1"
     },
     {
+      "name": "Rikey",
+      "surname": "Bobby",
+      "full_name": "Rikey Bobby",
+      "level": 47,
+      "class": "Druid",
+      "race": "Tauren",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
       "name": "Jackknife",
       "surname": "Hammer",
       "full_name": "Jackknife Hammer",
@@ -66,20 +76,10 @@
       "rank_name": "Rank 1"
     },
     {
-      "name": "Rikey",
-      "surname": "Bobby",
-      "full_name": "Rikey Bobby",
-      "level": 46,
-      "class": "Druid",
-      "race": "Tauren",
-      "rank": 2,
-      "rank_name": "Rank 2"
-    },
-    {
       "name": "Shirabe",
       "surname": "Tsukuyomi",
       "full_name": "Shirabe Tsukuyomi",
-      "level": 42,
+      "level": 43,
       "class": "Shaman",
       "race": "Windshaper Skyborne",
       "rank": 2,
@@ -207,6 +207,16 @@
     },
     {
       "name": "Vulpes",
+      "surname": "Warlock",
+      "full_name": "Vulpes Warlock",
+      "level": 11,
+      "class": "Warlock",
+      "race": "Orc",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
+      "name": "Vulpes",
       "surname": "Paladin",
       "full_name": "Vulpes Paladin",
       "level": 11,
@@ -216,22 +226,22 @@
       "rank_name": "Rank 2"
     },
     {
+      "name": "Cassandra",
+      "surname": "Mooth",
+      "full_name": "Cassandra Mooth",
+      "level": 10,
+      "class": "Hunter",
+      "race": "Tauren",
+      "rank": 4,
+      "rank_name": "Rank 4"
+    },
+    {
       "name": "Mawr",
       "surname": "Dawtz",
       "full_name": "Mawr Dawtz",
       "level": 10,
       "class": "Warlock",
       "race": "Undead",
-      "rank": 2,
-      "rank_name": "Rank 2"
-    },
-    {
-      "name": "Vulpes",
-      "surname": "Warlock",
-      "full_name": "Vulpes Warlock",
-      "level": 10,
-      "class": "Warlock",
-      "race": "Orc",
       "rank": 2,
       "rank_name": "Rank 2"
     },
@@ -246,12 +256,12 @@
       "rank_name": "Rank 2"
     },
     {
-      "name": "Cassandra",
-      "surname": "Mooth",
-      "full_name": "Cassandra Mooth",
-      "level": 9,
-      "class": "Hunter",
-      "race": "Tauren",
+      "name": "Paddie",
+      "surname": "Hearst",
+      "full_name": "Paddie Hearst",
+      "level": 7,
+      "class": "Unknown",
+      "race": "Unknown",
       "rank": 4,
       "rank_name": "Rank 4"
     },
