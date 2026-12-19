@@ -2,8 +2,8 @@
   "guild": "Beautiful Chaos",
   "ruleset": "Normal",
   "faction": "Horde",
-  "member_count": 35,
-  "updated": "2026-12-19T05:32:30.019507Z",
+  "member_count": 36,
+  "updated": "2026-12-19T06:44:34.192597Z",
   "members": [
     {
       "name": "Death",
@@ -186,22 +186,22 @@
       "rank_name": "Rank 4"
     },
     {
+      "name": "John",
+      "surname": "Landa",
+      "full_name": "John Landa",
+      "level": 14,
+      "class": "Hunter",
+      "race": "Windshaper Skyborne",
+      "rank": 4,
+      "rank_name": "Rank 4"
+    },
+    {
       "name": "Trav",
       "surname": "Titansbane",
       "full_name": "Trav Titansbane",
       "level": 13,
       "class": "Druid",
       "race": "Tauren",
-      "rank": 4,
-      "rank_name": "Rank 4"
-    },
-    {
-      "name": "John",
-      "surname": "Landa",
-      "full_name": "John Landa",
-      "level": 12,
-      "class": "Hunter",
-      "race": "Windshaper Skyborne",
       "rank": 4,
       "rank_name": "Rank 4"
     },
@@ -274,6 +274,16 @@
       "race": "Unknown",
       "rank": 4,
       "rank_name": "Rank 4"
+    },
+    {
+      "name": "Deathy",
+      "surname": "Smash",
+      "full_name": "Deathy Smash",
+      "level": 6,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 1,
+      "rank_name": "Rank 1"
     },
     {
       "name": "Jackknife",
