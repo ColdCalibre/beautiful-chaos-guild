@@ -2,8 +2,8 @@
   "guild": "Beautiful Chaos",
   "ruleset": "Normal",
   "faction": "Horde",
-  "member_count": 34,
-  "updated": "2026-12-19T01:51:35.964317Z",
+  "member_count": 35,
+  "updated": "2026-12-19T02:41:00.342912Z",
   "members": [
     {
       "name": "Death",
@@ -36,6 +36,16 @@
       "rank_name": "Rank 1"
     },
     {
+      "name": "Tankbareass",
+      "surname": "Moonchicken",
+      "full_name": "Tankbareass Moonchicken",
+      "level": 60,
+      "class": "Druid",
+      "race": "Tauren",
+      "rank": 1,
+      "rank_name": "Rank 1"
+    },
+    {
       "name": "Vulpes",
       "surname": "Rogue",
       "full_name": "Vulpes Rogue",
@@ -46,20 +56,10 @@
       "rank_name": "Rank 1"
     },
     {
-      "name": "Tankbareass",
-      "surname": "Moonchicken",
-      "full_name": "Tankbareass Moonchicken",
-      "level": 59,
-      "class": "Druid",
-      "race": "Tauren",
-      "rank": 1,
-      "rank_name": "Rank 1"
-    },
-    {
       "name": "Jackknife",
       "surname": "Hammer",
       "full_name": "Jackknife Hammer",
-      "level": 51,
+      "level": 52,
       "class": "Paladin",
       "race": "Undead",
       "rank": 1,
@@ -79,7 +79,7 @@
       "name": "Shirabe",
       "surname": "Tsukuyomi",
       "full_name": "Shirabe Tsukuyomi",
-      "level": 46,
+      "level": 47,
       "class": "Shaman",
       "race": "Windshaper Skyborne",
       "rank": 2,
@@ -89,7 +89,7 @@
       "name": "Stonecold",
       "surname": "Steveclawson",
       "full_name": "Stonecold Steveclawson",
-      "level": 41,
+      "level": 42,
       "class": "Druid",
       "race": "Tauren",
       "rank": 1,
@@ -192,6 +192,16 @@
       "level": 13,
       "class": "Druid",
       "race": "Tauren",
+      "rank": 4,
+      "rank_name": "Rank 4"
+    },
+    {
+      "name": "John",
+      "surname": "Landa",
+      "full_name": "John Landa",
+      "level": 12,
+      "class": "Hunter",
+      "race": "Windshaper Skyborne",
       "rank": 4,
       "rank_name": "Rank 4"
     },
