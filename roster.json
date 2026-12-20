@@ -3,7 +3,7 @@
   "ruleset": "Normal",
   "faction": "Horde",
   "member_count": 37,
-  "updated": "2026-12-20T15:33:55.150547Z",
+  "updated": "2026-12-20T16:51:55.640738Z",
   "members": [
     {
       "name": "Death",
@@ -300,8 +300,8 @@
       "surname": "Nspank",
       "full_name": "Tnknspank Nspank",
       "level": 2,
-      "class": "Unknown",
-      "race": "Unknown",
+      "class": "Paladin",
+      "race": "Undead",
       "rank": 4,
       "rank_name": "Rank 4"
     },
