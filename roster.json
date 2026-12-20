@@ -3,7 +3,7 @@
   "ruleset": "Normal",
   "faction": "Horde",
   "member_count": 37,
-  "updated": "2026-12-20T22:41:46.924616Z",
+  "updated": "2026-12-20T23:35:54.473980Z",
   "members": [
     {
       "name": "Death",
@@ -79,7 +79,7 @@
       "name": "Shirabe",
       "surname": "Tsukuyomi",
       "full_name": "Shirabe Tsukuyomi",
-      "level": 51,
+      "level": 52,
       "class": "Shaman",
       "race": "Windshaper Skyborne",
       "rank": 2,
