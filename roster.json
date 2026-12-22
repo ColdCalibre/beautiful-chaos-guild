@@ -3,7 +3,7 @@
   "ruleset": "Normal",
   "faction": "Horde",
   "member_count": 37,
-  "updated": "2026-12-21T23:32:02.026933Z",
+  "updated": "2026-12-22T00:53:37.619745Z",
   "members": [
     {
       "name": "Death",
@@ -79,7 +79,7 @@
       "name": "Shirabe",
       "surname": "Tsukuyomi",
       "full_name": "Shirabe Tsukuyomi",
-      "level": 53,
+      "level": 54,
       "class": "Shaman",
       "race": "Windshaper Skyborne",
       "rank": 2,
@@ -89,7 +89,7 @@
       "name": "Stonecold",
       "surname": "Steveclawson",
       "full_name": "Stonecold Steveclawson",
-      "level": 48,
+      "level": 49,
       "class": "Druid",
       "race": "Tauren",
       "rank": 1,
