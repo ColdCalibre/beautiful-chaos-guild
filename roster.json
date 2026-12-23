@@ -2,8 +2,8 @@
   "guild": "Beautiful Chaos",
   "ruleset": "Normal",
   "faction": "Horde",
-  "member_count": 37,
-  "updated": "2026-12-22T23:33:06.794106Z",
+  "member_count": 36,
+  "updated": "2026-12-23T00:54:18.789465Z",
   "members": [
     {
       "name": "Death",
@@ -66,6 +66,16 @@
       "rank_name": "Rank 2"
     },
     {
+      "name": "Shirabe",
+      "surname": "Tsukuyomi",
+      "full_name": "Shirabe Tsukuyomi",
+      "level": 55,
+      "class": "Shaman",
+      "race": "Windshaper Skyborne",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
       "name": "Jackknife",
       "surname": "Hammer",
       "full_name": "Jackknife Hammer",
@@ -76,20 +86,10 @@
       "rank_name": "Rank 1"
     },
     {
-      "name": "Shirabe",
-      "surname": "Tsukuyomi",
-      "full_name": "Shirabe Tsukuyomi",
-      "level": 54,
-      "class": "Shaman",
-      "race": "Windshaper Skyborne",
-      "rank": 2,
-      "rank_name": "Rank 2"
-    },
-    {
       "name": "Stonecold",
       "surname": "Steveclawson",
       "full_name": "Stonecold Steveclawson",
-      "level": 50,
+      "level": 51,
       "class": "Druid",
       "race": "Tauren",
       "rank": 1,
@@ -329,16 +329,6 @@
       "name": "Mootrain",
       "surname": "Mctankyface",
       "full_name": "Mootrain Mctankyface",
-      "level": 1,
-      "class": "Unknown",
-      "race": "Unknown",
-      "rank": 2,
-      "rank_name": "Rank 2"
-    },
-    {
-      "name": "Nores",
-      "surname": "Foryou",
-      "full_name": "Nores Foryou",
       "level": 1,
       "class": "Unknown",
       "race": "Unknown",
