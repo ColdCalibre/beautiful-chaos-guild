@@ -3,7 +3,7 @@
   "ruleset": "Normal",
   "faction": "Horde",
   "member_count": 36,
-  "updated": "2026-12-25T22:06:37.568869Z",
+  "updated": "2026-12-25T23:04:39.579041Z",
   "members": [
     {
       "name": "Death",
@@ -99,7 +99,7 @@
       "name": "Cold",
       "surname": "Calibre",
       "full_name": "Cold Calibre",
-      "level": 40,
+      "level": 41,
       "class": "Warlock",
       "race": "Orc",
       "rank": 2,
@@ -206,6 +206,16 @@
       "rank_name": "Rank 4"
     },
     {
+      "name": "Vulpes",
+      "surname": "Warrior",
+      "full_name": "Vulpes Warrior",
+      "level": 13,
+      "class": "Warrior",
+      "race": "Tauren",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
       "name": "Rocketz",
       "surname": "Gaming",
       "full_name": "Rocketz Gaming",
@@ -232,16 +242,6 @@
       "level": 11,
       "class": "Warlock",
       "race": "Orc",
-      "rank": 2,
-      "rank_name": "Rank 2"
-    },
-    {
-      "name": "Vulpes",
-      "surname": "Warrior",
-      "full_name": "Vulpes Warrior",
-      "level": 11,
-      "class": "Warrior",
-      "race": "Tauren",
       "rank": 2,
       "rank_name": "Rank 2"
     },
