@@ -3,7 +3,7 @@
   "ruleset": "Normal",
   "faction": "Horde",
   "member_count": 36,
-  "updated": "2026-12-24T23:36:04.982733Z",
+  "updated": "2026-12-25T00:52:51.303988Z",
   "members": [
     {
       "name": "Death",
@@ -36,6 +36,16 @@
       "rank_name": "Rank 1"
     },
     {
+      "name": "Shirabe",
+      "surname": "Tsukuyomi",
+      "full_name": "Shirabe Tsukuyomi",
+      "level": 60,
+      "class": "Shaman",
+      "race": "Windshaper Skyborne",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
       "name": "Tankbareass",
       "surname": "Moonchicken",
       "full_name": "Tankbareass Moonchicken",
@@ -54,16 +64,6 @@
       "race": "Troll",
       "rank": 1,
       "rank_name": "Rank 1"
-    },
-    {
-      "name": "Shirabe",
-      "surname": "Tsukuyomi",
-      "full_name": "Shirabe Tsukuyomi",
-      "level": 59,
-      "class": "Shaman",
-      "race": "Windshaper Skyborne",
-      "rank": 2,
-      "rank_name": "Rank 2"
     },
     {
       "name": "Rikey",
@@ -99,7 +99,7 @@
       "name": "Cold",
       "surname": "Calibre",
       "full_name": "Cold Calibre",
-      "level": 38,
+      "level": 39,
       "class": "Warlock",
       "race": "Orc",
       "rank": 2,
