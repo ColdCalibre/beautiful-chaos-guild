@@ -3,7 +3,7 @@
   "ruleset": "Normal",
   "faction": "Horde",
   "member_count": 40,
-  "updated": "2026-12-27T21:29:36.122004Z",
+  "updated": "2026-12-27T22:07:48.923205Z",
   "members": [
     {
       "name": "Death",
@@ -79,7 +79,7 @@
       "name": "Jackknife",
       "surname": "Hammer",
       "full_name": "Jackknife Hammer",
-      "level": 54,
+      "level": 55,
       "class": "Paladin",
       "race": "Undead",
       "rank": 1,
