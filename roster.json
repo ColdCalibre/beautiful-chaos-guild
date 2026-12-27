@@ -2,8 +2,8 @@
   "guild": "Beautiful Chaos",
   "ruleset": "Normal",
   "faction": "Horde",
-  "member_count": 36,
-  "updated": "2026-12-27T17:04:34.013501Z",
+  "member_count": 40,
+  "updated": "2026-12-27T17:59:19.397520Z",
   "members": [
     {
       "name": "Death",
@@ -99,7 +99,7 @@
       "name": "Cold",
       "surname": "Calibre",
       "full_name": "Cold Calibre",
-      "level": 47,
+      "level": 48,
       "class": "Warlock",
       "race": "Orc",
       "rank": 2,
@@ -186,6 +186,16 @@
       "rank_name": "Rank 4"
     },
     {
+      "name": "Mawr",
+      "surname": "Dawtz",
+      "full_name": "Mawr Dawtz",
+      "level": 16,
+      "class": "Warlock",
+      "race": "Undead",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
       "name": "Jackknife",
       "surname": "Druid",
       "full_name": "Jackknife Druid",
@@ -226,12 +236,22 @@
       "rank_name": "Rank 3"
     },
     {
-      "name": "Mawr",
-      "surname": "Dawtz",
-      "full_name": "Mawr Dawtz",
-      "level": 11,
-      "class": "Warlock",
-      "race": "Undead",
+      "name": "Vulpes",
+      "surname": "Hunter",
+      "full_name": "Vulpes Hunter",
+      "level": 12,
+      "class": "Hunter",
+      "race": "Orc",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
+      "name": "Vulpes",
+      "surname": "Druid",
+      "full_name": "Vulpes Druid",
+      "level": 12,
+      "class": "Druid",
+      "race": "Tauren",
       "rank": 2,
       "rank_name": "Rank 2"
     },
@@ -251,6 +271,26 @@
       "full_name": "Vulpes Paladin",
       "level": 11,
       "class": "Paladin",
+      "race": "Undead",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
+      "name": "Vulpes",
+      "surname": "Magus",
+      "full_name": "Vulpes Magus",
+      "level": 11,
+      "class": "Mage",
+      "race": "Troll",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
+      "name": "Vulpes",
+      "surname": "Priest",
+      "full_name": "Vulpes Priest",
+      "level": 11,
+      "class": "Priest",
       "race": "Undead",
       "rank": 2,
       "rank_name": "Rank 2"
