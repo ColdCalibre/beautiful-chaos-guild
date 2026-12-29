@@ -3,7 +3,7 @@
   "ruleset": "Normal",
   "faction": "Horde",
   "member_count": 39,
-  "updated": "2026-12-29T01:38:41.903421Z",
+  "updated": "2026-12-29T04:00:19.864166Z",
   "members": [
     {
       "name": "Death",
@@ -156,6 +156,16 @@
       "rank_name": "Rank 2"
     },
     {
+      "name": "Mawr",
+      "surname": "Dawtz",
+      "full_name": "Mawr Dawtz",
+      "level": 18,
+      "class": "Warlock",
+      "race": "Undead",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
       "name": "Curse",
       "surname": "Toomuch",
       "full_name": "Curse Toomuch",
@@ -174,16 +184,6 @@
       "race": "Windshaper Skyborne",
       "rank": 4,
       "rank_name": "Rank 4"
-    },
-    {
-      "name": "Mawr",
-      "surname": "Dawtz",
-      "full_name": "Mawr Dawtz",
-      "level": 16,
-      "class": "Warlock",
-      "race": "Undead",
-      "rank": 2,
-      "rank_name": "Rank 2"
     },
     {
       "name": "Jackknife",
@@ -227,21 +227,21 @@
     },
     {
       "name": "Vulpes",
-      "surname": "Hunter",
-      "full_name": "Vulpes Hunter",
-      "level": 12,
-      "class": "Hunter",
-      "race": "Orc",
-      "rank": 4,
-      "rank_name": "Rank 4"
-    },
-    {
-      "name": "Vulpes",
       "surname": "Druid",
       "full_name": "Vulpes Druid",
       "level": 12,
       "class": "Druid",
       "race": "Tauren",
+      "rank": 4,
+      "rank_name": "Rank 4"
+    },
+    {
+      "name": "Vulpes",
+      "surname": "Hunter",
+      "full_name": "Vulpes Hunter",
+      "level": 12,
+      "class": "Hunter",
+      "race": "Orc",
       "rank": 4,
       "rank_name": "Rank 4"
     },
@@ -267,21 +267,21 @@
     },
     {
       "name": "Vulpes",
-      "surname": "Magus",
-      "full_name": "Vulpes Magus",
-      "level": 11,
-      "class": "Mage",
-      "race": "Troll",
-      "rank": 4,
-      "rank_name": "Rank 4"
-    },
-    {
-      "name": "Vulpes",
       "surname": "Priest",
       "full_name": "Vulpes Priest",
       "level": 11,
       "class": "Priest",
       "race": "Undead",
+      "rank": 4,
+      "rank_name": "Rank 4"
+    },
+    {
+      "name": "Vulpes",
+      "surname": "Magus",
+      "full_name": "Vulpes Magus",
+      "level": 11,
+      "class": "Mage",
+      "race": "Troll",
       "rank": 4,
       "rank_name": "Rank 4"
     },
