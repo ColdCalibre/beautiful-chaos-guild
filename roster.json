@@ -3,7 +3,7 @@
   "ruleset": "Normal",
   "faction": "Horde",
   "member_count": 39,
-  "updated": "2026-12-29T05:52:05.116302Z",
+  "updated": "2026-12-29T07:13:11.228504Z",
   "members": [
     {
       "name": "Death",
@@ -89,7 +89,7 @@
       "name": "Cold",
       "surname": "Calibre",
       "full_name": "Cold Calibre",
-      "level": 49,
+      "level": 50,
       "class": "Warlock",
       "race": "Orc",
       "rank": 2,
