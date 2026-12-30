@@ -3,7 +3,7 @@
   "ruleset": "Normal",
   "faction": "Horde",
   "member_count": 39,
-  "updated": "2026-12-30T05:50:36.734590Z",
+  "updated": "2026-12-30T06:58:44.710523Z",
   "members": [
     {
       "name": "Death",
@@ -310,8 +310,8 @@
       "surname": "Poof",
       "full_name": "Pokepoke Poof",
       "level": 8,
-      "class": "Unknown",
-      "race": "Unknown",
+      "class": "Rogue",
+      "race": "Troll",
       "rank": 2,
       "rank_name": "Rank 2"
     },
