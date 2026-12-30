@@ -3,7 +3,7 @@
   "ruleset": "Normal",
   "faction": "Horde",
   "member_count": 39,
-  "updated": "2026-12-30T04:52:48.511283Z",
+  "updated": "2026-12-30T05:50:36.734590Z",
   "members": [
     {
       "name": "Death",
@@ -306,6 +306,16 @@
       "rank_name": "Rank 4"
     },
     {
+      "name": "Pokepoke",
+      "surname": "Poof",
+      "full_name": "Pokepoke Poof",
+      "level": 8,
+      "class": "Unknown",
+      "race": "Unknown",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
       "name": "Paddie",
       "surname": "Hearst",
       "full_name": "Paddie Hearst",
@@ -359,16 +369,6 @@
       "name": "Mootrain",
       "surname": "Mctankyface",
       "full_name": "Mootrain Mctankyface",
-      "level": 1,
-      "class": "Unknown",
-      "race": "Unknown",
-      "rank": 2,
-      "rank_name": "Rank 2"
-    },
-    {
-      "name": "Pokepoke",
-      "surname": "Poof",
-      "full_name": "Pokepoke Poof",
       "level": 1,
       "class": "Unknown",
       "race": "Unknown",
