@@ -3,7 +3,7 @@
   "ruleset": "Normal",
   "faction": "Horde",
   "member_count": 39,
-  "updated": "2026-12-31T04:52:28.868848Z",
+  "updated": "2026-12-31T05:50:31.627066Z",
   "members": [
     {
       "name": "Death",
@@ -186,6 +186,16 @@
       "rank_name": "Rank 4"
     },
     {
+      "name": "Pokepoke",
+      "surname": "Poof",
+      "full_name": "Pokepoke Poof",
+      "level": 16,
+      "class": "Rogue",
+      "race": "Troll",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
       "name": "Jackknife",
       "surname": "Druid",
       "full_name": "Jackknife Druid",
@@ -194,16 +204,6 @@
       "race": "Windshaper Skyborne",
       "rank": 4,
       "rank_name": "Rank 4"
-    },
-    {
-      "name": "Pokepoke",
-      "surname": "Poof",
-      "full_name": "Pokepoke Poof",
-      "level": 13,
-      "class": "Rogue",
-      "race": "Troll",
-      "rank": 2,
-      "rank_name": "Rank 2"
     },
     {
       "name": "Trav",
