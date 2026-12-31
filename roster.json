@@ -3,7 +3,7 @@
   "ruleset": "Normal",
   "faction": "Horde",
   "member_count": 39,
-  "updated": "2026-12-31T00:48:55.477185Z",
+  "updated": "2026-12-31T01:55:10.330872Z",
   "members": [
     {
       "name": "Death",
@@ -79,7 +79,7 @@
       "name": "Cold",
       "surname": "Calibre",
       "full_name": "Cold Calibre",
-      "level": 52,
+      "level": 53,
       "class": "Warlock",
       "race": "Orc",
       "rank": 2,
@@ -196,6 +196,16 @@
       "rank_name": "Rank 4"
     },
     {
+      "name": "Pokepoke",
+      "surname": "Poof",
+      "full_name": "Pokepoke Poof",
+      "level": 13,
+      "class": "Rogue",
+      "race": "Troll",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
       "name": "Trav",
       "surname": "Titansbane",
       "full_name": "Trav Titansbane",
@@ -304,16 +314,6 @@
       "race": "Undead",
       "rank": 4,
       "rank_name": "Rank 4"
-    },
-    {
-      "name": "Pokepoke",
-      "surname": "Poof",
-      "full_name": "Pokepoke Poof",
-      "level": 8,
-      "class": "Rogue",
-      "race": "Troll",
-      "rank": 2,
-      "rank_name": "Rank 2"
     },
     {
       "name": "Paddie",
