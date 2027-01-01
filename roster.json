@@ -2,8 +2,8 @@
   "guild": "Beautiful Chaos",
   "ruleset": "Normal",
   "faction": "Horde",
-  "member_count": 39,
-  "updated": "2027-01-01T05:55:08.616291Z",
+  "member_count": 32,
+  "updated": "2027-01-01T07:03:19.813444Z",
   "members": [
     {
       "name": "Death",
@@ -69,7 +69,7 @@
       "name": "Cold",
       "surname": "Calibre",
       "full_name": "Cold Calibre",
-      "level": 55,
+      "level": 56,
       "class": "Warlock",
       "race": "Orc",
       "rank": 2,
@@ -159,7 +159,7 @@
       "name": "Pokepoke",
       "surname": "Poof",
       "full_name": "Pokepoke Poof",
-      "level": 20,
+      "level": 21,
       "class": "Rogue",
       "race": "Troll",
       "rank": 2,
@@ -216,16 +216,6 @@
       "rank_name": "Rank 4"
     },
     {
-      "name": "Vulpes",
-      "surname": "Warrior",
-      "full_name": "Vulpes Warrior",
-      "level": 13,
-      "class": "Unknown",
-      "race": "Unknown",
-      "rank": 4,
-      "rank_name": "Rank 4"
-    },
-    {
       "name": "Rocketz",
       "surname": "Gaming",
       "full_name": "Rocketz Gaming",
@@ -234,66 +224,6 @@
       "race": "Undead",
       "rank": 3,
       "rank_name": "Rank 3"
-    },
-    {
-      "name": "Vulpes",
-      "surname": "Druid",
-      "full_name": "Vulpes Druid",
-      "level": 12,
-      "class": "Unknown",
-      "race": "Unknown",
-      "rank": 4,
-      "rank_name": "Rank 4"
-    },
-    {
-      "name": "Vulpes",
-      "surname": "Hunter",
-      "full_name": "Vulpes Hunter",
-      "level": 12,
-      "class": "Unknown",
-      "race": "Unknown",
-      "rank": 4,
-      "rank_name": "Rank 4"
-    },
-    {
-      "name": "Vulpes",
-      "surname": "Warlock",
-      "full_name": "Vulpes Warlock",
-      "level": 11,
-      "class": "Unknown",
-      "race": "Unknown",
-      "rank": 4,
-      "rank_name": "Rank 4"
-    },
-    {
-      "name": "Vulpes",
-      "surname": "Paladin",
-      "full_name": "Vulpes Paladin",
-      "level": 11,
-      "class": "Unknown",
-      "race": "Unknown",
-      "rank": 4,
-      "rank_name": "Rank 4"
-    },
-    {
-      "name": "Vulpes",
-      "surname": "Priest",
-      "full_name": "Vulpes Priest",
-      "level": 11,
-      "class": "Unknown",
-      "race": "Unknown",
-      "rank": 4,
-      "rank_name": "Rank 4"
-    },
-    {
-      "name": "Vulpes",
-      "surname": "Magus",
-      "full_name": "Vulpes Magus",
-      "level": 11,
-      "class": "Unknown",
-      "race": "Unknown",
-      "rank": 4,
-      "rank_name": "Rank 4"
     },
     {
       "name": "Cassandra",
