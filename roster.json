@@ -3,7 +3,7 @@
   "ruleset": "Normal",
   "faction": "Horde",
   "member_count": 39,
-  "updated": "2027-01-01T03:52:15.782935Z",
+  "updated": "2027-01-01T04:56:00.018698Z",
   "members": [
     {
       "name": "Death",
@@ -220,8 +220,8 @@
       "surname": "Warrior",
       "full_name": "Vulpes Warrior",
       "level": 13,
-      "class": "Warrior",
-      "race": "Tauren",
+      "class": "Unknown",
+      "race": "Unknown",
       "rank": 4,
       "rank_name": "Rank 4"
     },
