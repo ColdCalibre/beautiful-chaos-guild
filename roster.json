@@ -3,7 +3,7 @@
   "ruleset": "Normal",
   "faction": "Horde",
   "member_count": 39,
-  "updated": "2027-01-01T02:00:01.213665Z",
+  "updated": "2027-01-01T02:53:25.576908Z",
   "members": [
     {
       "name": "Death",
@@ -66,6 +66,16 @@
       "rank_name": "Rank 2"
     },
     {
+      "name": "Cold",
+      "surname": "Calibre",
+      "full_name": "Cold Calibre",
+      "level": 55,
+      "class": "Warlock",
+      "race": "Orc",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
       "name": "Jackknife",
       "surname": "Hammer",
       "full_name": "Jackknife Hammer",
@@ -74,16 +84,6 @@
       "race": "Undead",
       "rank": 1,
       "rank_name": "Rank 1"
-    },
-    {
-      "name": "Cold",
-      "surname": "Calibre",
-      "full_name": "Cold Calibre",
-      "level": 54,
-      "class": "Warlock",
-      "race": "Orc",
-      "rank": 2,
-      "rank_name": "Rank 2"
     },
     {
       "name": "Stonecold",
@@ -156,22 +156,22 @@
       "rank_name": "Rank 2"
     },
     {
+      "name": "Pokepoke",
+      "surname": "Poof",
+      "full_name": "Pokepoke Poof",
+      "level": 20,
+      "class": "Rogue",
+      "race": "Troll",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
+    {
       "name": "Mawr",
       "surname": "Dawtz",
       "full_name": "Mawr Dawtz",
       "level": 18,
       "class": "Warlock",
       "race": "Undead",
-      "rank": 2,
-      "rank_name": "Rank 2"
-    },
-    {
-      "name": "Pokepoke",
-      "surname": "Poof",
-      "full_name": "Pokepoke Poof",
-      "level": 18,
-      "class": "Rogue",
-      "race": "Troll",
       "rank": 2,
       "rank_name": "Rank 2"
     },
