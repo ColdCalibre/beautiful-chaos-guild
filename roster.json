@@ -3,7 +3,7 @@
   "ruleset": "Normal",
   "faction": "Horde",
   "member_count": 39,
-  "updated": "2027-01-01T04:56:00.018698Z",
+  "updated": "2027-01-01T05:55:08.616291Z",
   "members": [
     {
       "name": "Death",
@@ -240,8 +240,8 @@
       "surname": "Druid",
       "full_name": "Vulpes Druid",
       "level": 12,
-      "class": "Druid",
-      "race": "Tauren",
+      "class": "Unknown",
+      "race": "Unknown",
       "rank": 4,
       "rank_name": "Rank 4"
     },
@@ -250,8 +250,8 @@
       "surname": "Hunter",
       "full_name": "Vulpes Hunter",
       "level": 12,
-      "class": "Hunter",
-      "race": "Orc",
+      "class": "Unknown",
+      "race": "Unknown",
       "rank": 4,
       "rank_name": "Rank 4"
     },
@@ -260,8 +260,8 @@
       "surname": "Warlock",
       "full_name": "Vulpes Warlock",
       "level": 11,
-      "class": "Warlock",
-      "race": "Orc",
+      "class": "Unknown",
+      "race": "Unknown",
       "rank": 4,
       "rank_name": "Rank 4"
     },
@@ -270,8 +270,8 @@
       "surname": "Paladin",
       "full_name": "Vulpes Paladin",
       "level": 11,
-      "class": "Paladin",
-      "race": "Undead",
+      "class": "Unknown",
+      "race": "Unknown",
       "rank": 4,
       "rank_name": "Rank 4"
     },
@@ -280,8 +280,8 @@
       "surname": "Priest",
       "full_name": "Vulpes Priest",
       "level": 11,
-      "class": "Priest",
-      "race": "Undead",
+      "class": "Unknown",
+      "race": "Unknown",
       "rank": 4,
       "rank_name": "Rank 4"
     },
@@ -290,8 +290,8 @@
       "surname": "Magus",
       "full_name": "Vulpes Magus",
       "level": 11,
-      "class": "Mage",
-      "race": "Troll",
+      "class": "Unknown",
+      "race": "Unknown",
       "rank": 4,
       "rank_name": "Rank 4"
     },
