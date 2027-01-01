@@ -3,7 +3,7 @@
   "ruleset": "Normal",
   "faction": "Horde",
   "member_count": 32,
-  "updated": "2027-01-01T21:32:21.104457Z",
+  "updated": "2027-01-01T22:33:13.120411Z",
   "members": [
     {
       "name": "Death",
@@ -26,6 +26,16 @@
       "rank_name": "Rank 2"
     },
     {
+      "name": "Mootank",
+      "surname": "Moonchicken",
+      "full_name": "Mootank Moonchicken",
+      "level": 60,
+      "class": "Druid",
+      "race": "Tauren",
+      "rank": 1,
+      "rank_name": "Rank 1"
+    },
+    {
       "name": "Nowatta",
       "surname": "Foryou",
       "full_name": "Nowatta Foryou",
@@ -44,16 +54,6 @@
       "race": "Windshaper Skyborne",
       "rank": 2,
       "rank_name": "Rank 2"
-    },
-    {
-      "name": "Tankbareass",
-      "surname": "Moonchicken",
-      "full_name": "Tankbareass Moonchicken",
-      "level": 60,
-      "class": "Unknown",
-      "race": "Unknown",
-      "rank": 1,
-      "rank_name": "Rank 1"
     },
     {
       "name": "Cold",
