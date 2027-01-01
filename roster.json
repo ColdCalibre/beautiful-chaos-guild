@@ -3,7 +3,7 @@
   "ruleset": "Normal",
   "faction": "Horde",
   "member_count": 32,
-  "updated": "2027-01-01T18:41:43.918214Z",
+  "updated": "2027-01-01T19:41:24.777542Z",
   "members": [
     {
       "name": "Death",
@@ -50,8 +50,8 @@
       "surname": "Moonchicken",
       "full_name": "Tankbareass Moonchicken",
       "level": 60,
-      "class": "Druid",
-      "race": "Tauren",
+      "class": "Unknown",
+      "race": "Unknown",
       "rank": 1,
       "rank_name": "Rank 1"
     },
