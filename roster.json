@@ -3,8 +3,18 @@
   "ruleset": "Normal",
   "faction": "Horde",
   "member_count": 32,
-  "updated": "2027-01-02T05:39:02.027004Z",
+  "updated": "2027-01-02T06:48:55.554596Z",
   "members": [
+    {
+      "name": "Cold",
+      "surname": "Calibre",
+      "full_name": "Cold Calibre",
+      "level": 60,
+      "class": "Warlock",
+      "race": "Orc",
+      "rank": 2,
+      "rank_name": "Rank 2"
+    },
     {
       "name": "Death",
       "surname": "Snuggler",
@@ -52,16 +62,6 @@
       "level": 60,
       "class": "Shaman",
       "race": "Windshaper Skyborne",
-      "rank": 2,
-      "rank_name": "Rank 2"
-    },
-    {
-      "name": "Cold",
-      "surname": "Calibre",
-      "full_name": "Cold Calibre",
-      "level": 59,
-      "class": "Warlock",
-      "race": "Orc",
       "rank": 2,
       "rank_name": "Rank 2"
     },
